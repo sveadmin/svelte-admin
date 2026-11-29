@@ -50,7 +50,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "svelte": "^5.19.9",
+    "svelte": "^5.56.0",
     "@sveltejs/kit": "^2.17.1"
   },
   "devDependencies": {
@@ -67,7 +67,7 @@
     "globals": "^15.14.0",
     "jsdom": "^25.0.1",
     "publint": "^0.3.4",
-    "svelte": "^5.19.9",
+    "svelte": "^5.56.0",
     "svelte-check": "^4.1.4",
     "typescript": "^5.7.3",
     "typescript-eslint": "^8.20.0",

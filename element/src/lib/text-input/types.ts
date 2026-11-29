@@ -46,7 +46,7 @@ export interface ComponentTextInput extends SveadminComponent<
 {
 }
 
-export interface ComponentTextInputWrapped extends SveadminComponent<
+export interface ComponentTextWrappedInput extends SveadminComponent<
   typeof COMPONENT_TEXT_INPUT_WRAPPED,
   undefined,
   undefined,

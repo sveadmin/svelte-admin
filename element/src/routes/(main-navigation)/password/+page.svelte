@@ -13,11 +13,9 @@
   {/snippet}
   <PasswordSimple />
 </Accordion>
-{#if false}
 <Accordion>
   {#snippet title()}
     <h2>Password input wrapped</h2>
   {/snippet}
   <PasswordWrapped />
 </Accordion>
-{/if}

@@ -27,7 +27,7 @@
 <GridLine>
   <span class="grid-span-4">Textarea with script in children</span>
   <span class="grid-span-8">
-    <TextareaInput style="text-align: center;" value="This is an extra large text" >
+    <TextareaInput style="text-align: center;" value="This is an extra large text" isUnsanitizedSnippetAllowed={true}>
       <h1>Testing XSS</h1>
       {"<script>"}alert('Script in the children');{"</script>"}
       <img src="x" onerror={console.error('Script through image error in children')}>

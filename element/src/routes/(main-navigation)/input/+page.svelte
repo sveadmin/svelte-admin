@@ -10,6 +10,7 @@
   import InputComponent from '$lib/input/examples/input-component.ts.svelte'
 
 </script>
+{#if false}
 <Accordion>
   {#snippet title()}
     <h2>Label usage with inputs</h2>
@@ -37,7 +38,7 @@
   {/snippet}
   <InputGrid />
 </Accordion>
-
+{/if}
 <Accordion>
   {#snippet title()}
     <h2>Using different components</h2>

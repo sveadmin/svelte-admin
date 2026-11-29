@@ -64,6 +64,7 @@ export interface TextareaDisplayProps extends AriaOptional,
     literal?: ComponentLiteral,
   };
   isCopyingEnabledOnClick?: boolean;
+  isUnsanitizedSnippetAllowed?: boolean;
   literalClass?: string | string[];
   literalStyle?: string | string[];
 }

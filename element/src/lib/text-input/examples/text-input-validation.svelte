@@ -15,7 +15,7 @@
 
   import {
     TextInput,
-    TextInputWrapped,
+    TextWrappedInput,
   } from '$lib/text-input/index.js'
 
   const validators = createFieldValidator([requiredValidator()])
@@ -34,7 +34,7 @@
 </GridLine>
 <GridLine>
   <h3 class="grid-span-6">Wrapped text has no error message display, but indicates issue</h3>
-  <TextInputWrapped class="grid-span-3" validators={validatorsWrapped} />
+  <TextWrappedInput class="grid-span-3" validators={validatorsWrapped} />
   <span class="grid-span-3">{validators?.result?.message}</span>
 </GridLine>
 <GridLine>

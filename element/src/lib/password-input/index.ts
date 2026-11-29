@@ -1,8 +1,8 @@
 import PasswordInput from './password-input.svelte'
-import PasswordInputWrapped from './password-input-wrapped.svelte'
+import PasswordWrappedInput from './password-wrapped-input.svelte'
 
 export {
   PasswordInput,
-  PasswordInputWrapped,
+  PasswordWrappedInput,
 }
 export * from './types.js'

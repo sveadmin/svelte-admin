@@ -62,7 +62,7 @@
     childrenConfig = $bindable({}),
     class: classList = $bindable([]),
     cluster = Cluster,
-    componentConfig,
+    componentConfig = $bindable({}),
     helper = $bindable([]),
     id = $bindable('password-' + Math.random().toString(36).substring(2, 6)),
     isLowercaseRequired = $bindable(false),
@@ -125,7 +125,7 @@
       && e.key !== 'Enter') {
       return true
     }
-    const target = e.target as HTMLInputElement
+    const target = e.currentTarget as HTMLInputElement
     isRevealed = !isRevealed
     focusPrevious(target)
     return true
@@ -219,6 +219,7 @@
 // $inspect(helper.map(h => h.result), value, validators)
 $inspect('PW CC', passwordConfig, childrenConfig)
 // $inspect('PW valid', validators)
+$inspect('REEVEVEV', isRevealed)
 
 </script>
 

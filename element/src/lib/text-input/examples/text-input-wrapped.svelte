@@ -11,7 +11,7 @@
 
   import {
     TextInput,
-    TextInputWrapped,
+    TextWrappedInput,
   } from '$lib/text-input/index.js'
 
   import type {
@@ -28,19 +28,19 @@
 
 <GridLine class="demopage-text-input">
   <h3 class="grid-span-6">Wrapped container with custom input</h3>
-  <TextInputWrapped class="grid-span-3" input={inputElement} />
+  <TextWrappedInput class="grid-span-3" input={inputElement} />
 </GridLine>
 <GridLine class="demopage-text-input">
   <h3 class="grid-span-6">Wrapped container with custom input but value overwrite</h3>
-  <TextInputWrapped class="grid-span-3" input={inputElement} value="This is the value from the wrapper"/>
+  <TextWrappedInput class="grid-span-3" input={inputElement} value="This is the value from the wrapper"/>
 </GridLine>
 <GridLine class="demopage-text-input">
   <h3 class="grid-span-6">Wrapped container with placeholder</h3>
-  <TextInputWrapped class="grid-span-3" value="" placeholder="Using Sveadmin placeholder"/>
+  <TextWrappedInput class="grid-span-3" value="" placeholder="Using Sveadmin placeholder"/>
   <h3 class="grid-span-6">Small wrapped container with placeholder</h3>
-  <TextInputWrapped class="grid-span-3" value="" placeholder="Using Sveadmin placeholder" size={SIZE_SMALL}/>
+  <TextWrappedInput class="grid-span-3" value="" placeholder="Using Sveadmin placeholder" size={SIZE_SMALL}/>
   <h3 class="grid-span-6">Large wrapped container with placeholder</h3>
-  <TextInputWrapped class="grid-span-4" value="" placeholder="Using Sveadmin placeholder" size={SIZE_LARGE}/>
+  <TextWrappedInput class="grid-span-4" value="" placeholder="Using Sveadmin placeholder" size={SIZE_LARGE}/>
   <h3 class="grid-span-6">Etra large wrapped container with placeholder</h3>
-  <TextInputWrapped class="grid-span-5" value="" placeholder="Using Sveadmin placeholder" size={SIZE_EXTRA_LARGE}/>
+  <TextWrappedInput class="grid-span-5" value="" placeholder="Using Sveadmin placeholder" size={SIZE_EXTRA_LARGE}/>
 </GridLine>

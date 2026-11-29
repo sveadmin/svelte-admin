@@ -46,7 +46,7 @@ export interface ComponentPasswordInput extends SveadminComponent<
 {
 }
 
-export interface ComponentPasswordInputWrapped extends SveadminComponent<
+export interface ComponentPasswordWrappedInput extends SveadminComponent<
   typeof COMPONENT_PASSWORD_INPUT_WRAPPED,
   undefined,
   undefined,
@@ -94,6 +94,32 @@ export interface PasswordInputProps extends Omit<TextInputProps, 'componentConfi
 
 export interface PasswordWrappedInputProps extends PasswordInputProps
 {
+  childrenConfig?: {
+    0?: TextInputProps;
+    1?: ButtonInputProps;
+    2?: TextDisplayProps;
+    3?: ImageWrappedDisplayProps;
+    4?: PasswordHelperDisplayProps;
+    5?: PasswordInputProps;
+    button?: ButtonInputProps;
+    helper?: PasswordHelperDisplayProps;
+    input?: TextInputProps;
+    helperText?: TextDisplayProps;
+    helperIcon?: ImageWrappedDisplayProps;
+    container?: PasswordInputProps;
+  },
+  componentConfig?: {
+    0?: ComponentTextInput;
+    1?: ComponentButton;
+    2?: ComponentTextDisplay;
+    3?: ComponentImageWrapped;
+    5?: ComponentPasswordInput;
+    button?: ComponentButton;
+    input?: ComponentTextInput;
+    helperText?: ComponentTextDisplay;
+    helperIcon?: ComponentImageWrapped;
+    container?: ComponentPasswordInput;
+  };
 }
 
 export interface PasswordHelper {

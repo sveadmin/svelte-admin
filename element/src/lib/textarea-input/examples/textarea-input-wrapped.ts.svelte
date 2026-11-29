@@ -1,6 +1,6 @@
 <script lang="ts">
   import {
-    TextareaInputWrapped,
+    TextareaWrappedInput,
   } from '$lib/textarea-input/index.js'
 
   import {
@@ -17,5 +17,5 @@
 
 <GridLine>
   <span class="grid-span-4">Showing off a placeholder</span>
-  <TextareaInputWrapped class="grid-span-8" placeholder="This is the placeholder" />
+  <TextareaWrappedInput class="grid-span-8" placeholder="This is the placeholder" />
 </GridLine>

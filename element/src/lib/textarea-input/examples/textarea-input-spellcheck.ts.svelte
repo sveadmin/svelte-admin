@@ -23,11 +23,11 @@
 </GridLine>
 <GridLine>
   <span class="grid-span-6">
-    <TextareaInput style="text-align: center;" spellcheck="true" value="This is an extra large text" >
+    <TextareaInput style="text-align: center;" spellcheck="true" value="This is an extra large text" isUnsanitizedSnippetAllowed={true}>
       <h1>This paragraph is using the same width as the one to the right.</h1><h2>This one is using the width definition on the parent elemment.</h2>
     </TextareaInput>
   </span>
-  <TextareaInput class="grid-span-6" spellcheck="true" style="text-align: center;"  value="This is an extra large text" >
+  <TextareaInput class="grid-span-6" spellcheck="true" style="text-align: center;"  value="This is an extra large text" isUnsanitizedSnippetAllowed={true}>
     <h1>This paragraph is using the same width as the one to the left</h1><h2>This one sizes the literal element direktly.</h2>
   </TextareaInput>
 </GridLine>

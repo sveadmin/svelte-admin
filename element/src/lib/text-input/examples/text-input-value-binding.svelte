@@ -9,7 +9,7 @@
 
   import {
     TextInput,
-    TextInputWrapped,
+    TextWrappedInput,
   } from '$lib/text-input/index.js'
 
   let boundValue = $state('')
@@ -75,6 +75,6 @@
 </GridLine>
 <GridLine>
   <h3 class="grid-span-6">Bound placeholder works with wrapped element</h3>
-  <TextInputWrapped class="grid-span-3" value="" bind:placeholder={boundPlaceholder}/>
+  <TextWrappedInput class="grid-span-3" value="" bind:placeholder={boundPlaceholder}/>
   <TextInput class="grid-span-3" bind:value={boundPlaceholder} placeholder="Placeholder for the other input"/>
 </GridLine>

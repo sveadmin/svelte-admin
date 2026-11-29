@@ -41,6 +41,7 @@
     instance = $bindable({ref: undefined}),
     isCopyingEnabledOnClick = false,
     isHTML = true,
+    isUnsanitizedSnippetAllowed = false,
     literalClass = $bindable([]),
     literalStyle = $bindable([]),
     onClick,
@@ -98,7 +99,8 @@
   onclick={onElementClick}
   style={styles.join(';')}
   bind:this={instance.ref} >
-  {#if children}
+  {#if isUnsanitizedSnippetAllowed
+    && children}
     {@render children()}
   {:else}
     <Component {...literalConfig} bind:value/>

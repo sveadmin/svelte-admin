@@ -61,6 +61,21 @@ sveadropdowncontainer.focus input.attachRight {
     border-radius           : var(--border-radius-s) 0 0 var(--border-radius-s);
     border-right            : 0;
 }
+
+sveadropdowncontainer.focus button.inputBorder {
+    outline                 : 0;
+    border                  : solid var(--border-thickness-s) rgb(var(--selection-color))
+}
+
+sveadropdowncontainer.focus button.inputBorder.attachLeft {
+    border-left             : 0;
+    border-radius           : 0 var(--border-radius-s) var(--border-radius-s) 0;
+}
+
+sveadropdowncontainer.focus button.inputBorder.attachRight {
+    border-radius           : var(--border-radius-s) 0 0 var(--border-radius-s);
+    border-right            : 0;
+}
 /* 
 sveadropdowncontainer input:focus {
     border-bottom-left-radius   : 0;

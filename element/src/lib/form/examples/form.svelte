@@ -38,7 +38,7 @@
 
   import {
     TextInput,
-    TextInputWrapped,
+    TextWrappedInput,
   } from '$lib/text-input/index.js';
 
   import { addressLine1Config } from './config/address-line1.js'
@@ -154,10 +154,10 @@
       <span><DropdownSearch {onInput} bind:value={data.title} {...titleConfig} /></span>
       <span class="grid-span-2">Name</span>
       <span class="grid-span-3">
-        <TextInputWrapped {onInput} bind:value={data.firstName} {...firstNameConfig} />
+        <TextWrappedInput {onInput} bind:value={data.firstName} {...firstNameConfig} />
       </span>
       <span class="grid-span-3">
-        <TextInputWrapped {onInput} bind:value={data.lastName} {...lastNameConfig} />
+        <TextWrappedInput {onInput} bind:value={data.lastName} {...lastNameConfig} />
       </span>
     </GridLine>
     <GridLine>
@@ -169,20 +169,20 @@
     <GridLine>
       <span class="grid-span-2">Address</span>
       <span class="grid-span-6">
-        <TextInputWrapped {onInput} bind:value={data.addressLine1} {...addressLine1Config} />
+        <TextWrappedInput {onInput} bind:value={data.addressLine1} {...addressLine1Config} />
       </span>
     </GridLine>
     <GridLine>
       <span class="grid-span-6 grid-start-3">
-        <TextInputWrapped {onInput} bind:value={data.addressLine2} placeholder="Address line 2" />
+        <TextWrappedInput {onInput} bind:value={data.addressLine2} placeholder="Address line 2" />
       </span>
     </GridLine>
     <GridLine>
       <span class="grid-span-2 grid-start-3">
-        <TextInputWrapped {onInput} bind:value={data.zipCode} {...zipCodeConfig} />
+        <TextWrappedInput {onInput} bind:value={data.zipCode} {...zipCodeConfig} />
       </span>
       <span class="grid-span-4">
-        <TextInputWrapped {onInput} bind:value={data.city} {...cityConfig} />
+        <TextWrappedInput {onInput} bind:value={data.city} {...cityConfig} />
       </span>
       <span class="grid-span-3" data-testid="country-container">
         <CountrySelector {onInput} bind:value={data.country} data={{testid: 'country'}} {maskPartReducer} />

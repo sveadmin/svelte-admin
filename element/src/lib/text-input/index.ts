@@ -4,7 +4,7 @@ import {
 
 import TextInput from './text-input.svelte'
 import TextInputPlaceholder from './text-input-placeholder.svelte'
-import TextInputWrapped from './text-input-wrapped.svelte'
+import TextWrappedInput from './text-wrapped-input.svelte'
 
 import {
   COMPONENT_TEXT_INPUT,
@@ -14,7 +14,7 @@ import {
 export {
   TextInput,
   TextInputPlaceholder,
-  TextInputWrapped,
+  TextWrappedInput,
 }
 
 export * from './types.js'
@@ -26,5 +26,5 @@ defaultComponents.add(
 
 defaultComponents.add(
   COMPONENT_TEXT_INPUT_WRAPPED,
-  TextInputWrapped,
+  TextWrappedInput,
 )

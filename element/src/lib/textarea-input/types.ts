@@ -28,7 +28,7 @@ export interface ComponentTextareaInput extends SveadminComponent<
 {
 }
 
-export interface ComponentTextareaInputWrapped extends SveadminComponent<
+export interface ComponentTextareaWrappedInput extends SveadminComponent<
   typeof COMPONENT_TEXTAREA_INPUT_WRAPPED,
   undefined,
   TextareaWrappedInputProps

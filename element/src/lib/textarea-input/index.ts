@@ -3,7 +3,7 @@ import {
 } from '$lib/component/index.js'
 
 import TextareaInput from './textarea-input.svelte'
-import TextareaInputWrapped from './textarea-input-wrapped.svelte'
+import TextareaWrappedInput from './textarea-wrapped-input.svelte'
 
 import {
   COMPONENT_TEXTAREA_INPUT,
@@ -12,7 +12,7 @@ import {
 
 export {
   TextareaInput,
-  TextareaInputWrapped,
+  TextareaWrappedInput,
 }
 
 export * from './types.js'
@@ -24,5 +24,5 @@ defaultComponents.add(
 
 defaultComponents.add(
   COMPONENT_TEXTAREA_INPUT_WRAPPED,
-  TextareaInputWrapped
+  TextareaWrappedInput
 )

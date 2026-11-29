@@ -1,6 +1,6 @@
 <script lang="ts">
   import {
-    PasswordInputWrapped,
+    PasswordWrappedInput,
   } from '$lib/password-input/index.js'
 
   import {
@@ -22,7 +22,7 @@
   <span class="grid-span-4">Normal size password input</span>
   <span class="grid-span-8">
     <form>
-      <PasswordInputWrapped id="password-wrapped1"
+      <PasswordWrappedInput id="password-wrapped1"
         isLowercaseRequired={true}
         isNumberRequired={true}
         minimumLength=8 />
@@ -33,7 +33,7 @@
   <span class="grid-span-4">Small size password input</span>
   <span class="grid-span-8">
     <form>
-      <PasswordInputWrapped isSpecialCharacterRequired={true}
+      <PasswordWrappedInput isSpecialCharacterRequired={true}
         isUppercaseRequired={true}
         maximumLength=8
         size={SIZE_SMALL} />
@@ -44,7 +44,7 @@
   <span class="grid-span-4">Large size password input</span>
   <span class="grid-span-8">
     <form>
-      <PasswordInputWrapped isLowercaseRequired={true}
+      <PasswordWrappedInput isLowercaseRequired={true}
         isNumberRequired={true}
         isSpecialCharacterRequired={true}
         isUppercaseRequired={true}
@@ -58,7 +58,7 @@
   <span class="grid-span-4">Extra large size password input</span>
   <span class="grid-span-8">
     <form>
-      <PasswordInputWrapped isLowercaseRequired={true}
+      <PasswordWrappedInput isLowercaseRequired={true}
         isNumberRequired={true}
         isSpecialCharacterRequired={true}
         isUppercaseRequired={true}
@@ -72,7 +72,7 @@
   <span class="grid-span-4">Password input with no criteria</span>
   <span class="grid-span-8">
     <form>
-      <PasswordInputWrapped childrenConfig={{input: {stlye: "flex:1"}}}/>
+      <PasswordWrappedInput childrenConfig={{input: {stlye: "flex:1"}}}/>
     </form>
   </span>
 </GridLine>
@@ -80,7 +80,7 @@
   <span class="grid-span-4">Password input without helper (only error display)</span>
   <span class="grid-span-8">
     <form>
-      <PasswordInputWrapped isLowercaseRequired={true}
+      <PasswordWrappedInput isLowercaseRequired={true}
         isNumberRequired={true} 
         isPasswordHelperVisible={false}
         isSpecialCharacterRequired={true}
@@ -103,7 +103,7 @@
         }
       }}
       class="grid-span-8"
-      component={PasswordInputWrapped}
+      component={PasswordWrappedInput}
       id="password"
       isPasswordHelperVisible={false}
       label="Password"
