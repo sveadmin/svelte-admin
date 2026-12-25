@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import CountrySelector from './country-selector.svelte'
 import FlagInput from './flag-input.svelte'

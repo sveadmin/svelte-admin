@@ -2,20 +2,20 @@
   import {
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_CURRENCY_DISPLAY_NAME,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     CurrencyDisplayWrapped,
-  } from '$lib/currency-display/index.js'
+  } from '#lib/currency-display/index.js'
 </script>
 
 <GridContainer>

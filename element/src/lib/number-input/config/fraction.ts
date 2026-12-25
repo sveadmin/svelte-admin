@@ -1,10 +1,10 @@
 import type {
   AllowedSize
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   TextInputPartText
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 
 export function fractionGenerator(fractionDigits: number, size?: AllowedSize) : TextInputPartText {

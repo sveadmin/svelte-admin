@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { page } from '$app/stores'
+  import { page } from '$app/state'
 
   import {
     loader,
@@ -28,7 +28,7 @@
 <main>
   <nav>
     {#each tutorialPages as tutorialPage}
-      <a href="{tutorialPage.route}" class:active={tutorialPage.route === $page.route.id}>{tutorialPage.label}</a>
+      <a href="{tutorialPage.route}" class:active={tutorialPage.route === page.route.id}>{tutorialPage.label}</a>
       
     {/each}
   </nav>

@@ -2,7 +2,7 @@
   import type {
     Option,
     OptionStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   export {
     renderTag,

@@ -3,29 +3,29 @@
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import {
     COMPONENT_NUMBER_INPUT,
     NumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import type {
     ComponentNumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   let value : number[] = $state([123.45, 987.65])
 

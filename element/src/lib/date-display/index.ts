@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import DateDisplay from './date-display.svelte'
 import DateDisplayWrapped from './date-display-wrapped.svelte'

@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     SIZE_DIRECTION_VERTICAL
-  } from '$lib/types.js';
+  } from '#lib/types.js';
 
   import type {
     ImageDisplayProps,
@@ -10,7 +10,7 @@
   import {
     normalizeArray,
     normalizeVisibleSize,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     parseSizeDefinition,

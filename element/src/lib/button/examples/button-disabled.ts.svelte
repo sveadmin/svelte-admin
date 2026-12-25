@@ -1,11 +1,11 @@
 <script lang="ts">
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   let isButtonDisabled = $state(false)
 

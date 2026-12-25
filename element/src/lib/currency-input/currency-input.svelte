@@ -6,27 +6,27 @@
 
   import {
     COMPONENT_DROPDOWN_SEARCH,
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import type {
     ComponentDropdown,
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import {
     normalizeArray,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import {
     COMPONENT_NUMBER_INPUT,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import type {
     ComponentNumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import type {
     CurrencyInputProps,

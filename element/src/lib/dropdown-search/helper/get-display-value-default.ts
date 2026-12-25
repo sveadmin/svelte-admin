@@ -4,7 +4,7 @@ import {
 
 import type {
   OptionIndexed,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import * as translations from '../translation/index.js'
 

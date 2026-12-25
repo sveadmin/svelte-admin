@@ -12,31 +12,31 @@
   import type {
     KeyMap,
     ValueHelperStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     prepareJumpToNext,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import type {
     ComponentTextDisplayWrapped
-  } from '$lib/text-display/index.js';
+  } from '#lib/text-display/index.js';
 
   import {
     COMPONENT_TEXT_INPUT,
-  } from '$lib/text-input/index.js';
+  } from '#lib/text-input/index.js';
 
   import type {
     ComponentTextInput
-  } from '$lib/text-input/index.js';
+  } from '#lib/text-input/index.js';
 
   import {
     DECIMAL_SEPARATOR_CONVERTER,

@@ -9,7 +9,7 @@
     CONTROL_INPUT_TYPE_BUTTON,
     SIZE_DIRECTION_VERTICAL,
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -18,11 +18,11 @@
     normalizeIcon,
     normalizeVisibleSize,
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import type {
     ImageWrappedDisplayProps,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import type {
     ButtonInputProps,

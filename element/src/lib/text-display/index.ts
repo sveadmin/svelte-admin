@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import TextDisplay from './text-display.svelte'
 import TextDisplayWrapped from './text-display-wrapped.svelte'

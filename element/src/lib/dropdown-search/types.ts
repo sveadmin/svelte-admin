@@ -18,11 +18,11 @@ import type {
   SveadminComponent,
   ValueHelperStore,
   ValuesOptional,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   TextInputProps,
-} from '$lib/text-input/types.js'
+} from '#lib/text-input/types.js'
 
 export const COMPONENT_DROPDOWN_SEARCH = 'dropdown-search'
 

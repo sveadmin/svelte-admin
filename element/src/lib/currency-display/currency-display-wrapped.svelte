@@ -1,15 +1,15 @@
 <script lang="ts">
   import {
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     NUMBER_CURRENCY_DISPLAY_NAME,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     NumberDisplayWrapped,
-  } from '$lib/number-display/index.js'
+  } from '#lib/number-display/index.js'
 
   import type {
     CurrencyWrappedDisplayProps,
@@ -18,7 +18,7 @@
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
   import CurrencyDisplay from './currency-display.svelte'
 
-  import '$lib/number-display/number-display.css'
+  import '#lib/number-display/number-display.css'
 
   let {
     childrenConfig,

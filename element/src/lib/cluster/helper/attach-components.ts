@@ -1,25 +1,25 @@
 import type {
   SveadminComponent,
   SveadminElement,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   mergeProperties,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 import {
   COMPONENT_LITERAL,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import {
   COMPONENT_IMAGE,
   COMPONENT_IMAGE_WRAPPED,
-} from '$lib/image/index.js'
+} from '#lib/image/index.js'
 
 import {
   COMPONENT_TEXT_DISPLAY,
   COMPONENT_TEXT_DISPLAY_WRAPPED,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 let attachNext: boolean = false,
   lastDynamicPart: SveadminComponent<any> | undefined

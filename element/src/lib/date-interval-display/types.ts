@@ -1,11 +1,11 @@
 import type {
   DateCalendar
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 import type {
   ClassListOptional,
   StyleOptional,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export const COMPONENT_DATE_INTERVAL_DISPLAY = 'date-interval-display'
 

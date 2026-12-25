@@ -8,7 +8,7 @@ import type {
 
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareValidatorParser(nestedValidators: {[key: number] : ValidatorStore}) {
   return (

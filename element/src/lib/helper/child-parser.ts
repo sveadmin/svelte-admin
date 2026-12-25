@@ -1,6 +1,6 @@
 import type {
   ChildrenDefinition,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function childParser(
   object: ChildrenDefinition | undefined,

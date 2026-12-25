@@ -1,16 +1,16 @@
 <script lang="ts">
   import {
     CountrySelector,
-  } from '$lib/country-selector/index.js'
+  } from '#lib/country-selector/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Input,
     InputWrapped,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     formattedLabel,

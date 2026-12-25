@@ -1,16 +1,16 @@
 import {
   TEXT_INPUT_TYPE_TEXT,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 
 import {
   COMPONENT_TEXT_INPUT,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 import type {
   ComponentTextInput,
   TextInputProps,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 export function passwordVisible (options?: TextInputProps) : ComponentTextInput
 {

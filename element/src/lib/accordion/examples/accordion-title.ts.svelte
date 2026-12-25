@@ -2,23 +2,23 @@
   import {
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import type {
     AccordionTitleProps,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import {
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import {
     TextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 </script>
 
 <Accordion title="Simple title definition">

@@ -1,6 +1,6 @@
 import {
   focusNext,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 export function prepareJumpToNext(extraCondition?: ((event: KeyboardEvent) => boolean)) : (event: KeyboardEvent) => boolean {
   return (event: KeyboardEvent) : any => {

@@ -3,21 +3,21 @@
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     countryOptions as defaultContryOptions,
-  } from '$lib/country-selector/index.js'
+  } from '#lib/country-selector/index.js'
 
   import {
     CountrySelector
-  } from '$lib/country-selector/index.js';
+  } from '#lib/country-selector/index.js';
 
   const countryOptions = defaultContryOptions.filter(value => ['FR', 'BE', 'DE', 'ES'].indexOf(value.value) > -1)
 </script>

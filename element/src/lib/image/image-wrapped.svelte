@@ -10,10 +10,10 @@
 
   import {
     SIZE_DIRECTION_VERTICAL
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import type {
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -21,7 +21,7 @@
     dataParser,
     normalizeArray,
     normalizeVisibleSize,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     prepareHidePreview,

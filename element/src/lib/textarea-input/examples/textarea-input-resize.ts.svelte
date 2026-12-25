@@ -4,17 +4,17 @@
     RESIZE_HORIZONTAL,
     RESIZE_VERTICAL,
     TextareaInput,
-  } from '$lib/textarea-input/index.js'
+  } from '#lib/textarea-input/index.js'
   
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
 </script>
 

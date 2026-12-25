@@ -2,15 +2,15 @@
   import {
     NUMBER_STYLE_CURRENCY,
     parseNumberMask,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import type {
     NumberOptions,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     TextDisplay,
-   } from '$lib/text-display/index.js'
+   } from '#lib/text-display/index.js'
 
   import {
     optionConverterFractionDigits,
@@ -19,7 +19,7 @@
     optionConverterSignDisplay,
     optionConverterUseGrouping,
     optionConverterZeroPadded,
-  } from '$lib/number-display/helper/index.js'
+  } from '#lib/number-display/helper/index.js'
 
   import {
     optionConverterCurrency,

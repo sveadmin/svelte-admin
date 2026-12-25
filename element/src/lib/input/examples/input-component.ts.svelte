@@ -6,29 +6,29 @@
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Input,
     InputWrapped,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     NumberInput,
     // NumberWrappedInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import type {
     ComponentNumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import {
     PasswordWrappedInput,
-  } from '$lib/password-input/index.js'
+  } from '#lib/password-input/index.js'
 
   import type {
     ComponentPasswordWrappedInput,
-  } from '$lib/password-input/index.js'
+  } from '#lib/password-input/index.js'
 
   const validators = createFieldValidator([requiredValidator()]), //If the same instance is used, the two validator gets updated by both inputs
     validators2 = createFieldValidator(validators) //If the same instance is used, the two validator gets updated by both inputs

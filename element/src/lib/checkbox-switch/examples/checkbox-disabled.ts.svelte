@@ -1,15 +1,15 @@
 <script lang="ts">
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     CheckboxSwitch,
-  } from '$lib/checkbox-switch/index.js'
+  } from '#lib/checkbox-switch/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   let isDisabled = $state(true)
   

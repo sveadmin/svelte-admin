@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import CheckboxSwitch from './checkbox-switch.svelte'
 

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type {
   SveadminComponentMask
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   DATE_DAY_2DIGIT,
@@ -27,18 +27,18 @@ import {
   COMPONENT_TIME,
   COMPONENT_WEEK,
   COMPONENT_YEAR,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import {
   NUMBER_STYLE_CURRENCY,
   NUMBER_STYLE_DECIMAL,
   NUMBER_STYLE_PERCENT,
   TEXT_DISPLAY_TYPE_NUMBER,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import {
   COMPONENT_TEXT_DISPLAY,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 import {
   COMPONENT_LITERAL

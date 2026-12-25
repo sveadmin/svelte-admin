@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import TextInput from './text-input.svelte'
 import TextInputPlaceholder from './text-input-placeholder.svelte'

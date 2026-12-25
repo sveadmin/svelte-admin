@@ -7,11 +7,11 @@
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     InputWrapped,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   const validators = createFieldValidator([requiredValidator()]) //If the same instance is used, the two validator gets updated by both inputs
 </script>

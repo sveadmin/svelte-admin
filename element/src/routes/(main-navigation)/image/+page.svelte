@@ -4,11 +4,11 @@
     Image,
     ImageMap,
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import logoVector from './assets/logo.svg'
   import logoRasterized from './assets/logo.png'

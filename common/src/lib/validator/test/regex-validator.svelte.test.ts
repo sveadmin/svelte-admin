@@ -6,11 +6,11 @@ import {
 
 import {
   rune,
-} from '$lib/rune/index.js'
+} from '#lib/rune/index.js'
 
 import type{
   Rune,
-} from '$lib/rune/index.js'
+} from '#lib/rune/index.js'
 
 import {
   createFieldValidator,

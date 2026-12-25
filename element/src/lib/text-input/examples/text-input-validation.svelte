@@ -7,16 +7,16 @@
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Input,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     TextInput,
     TextWrappedInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   const validators = createFieldValidator([requiredValidator()])
   const validatorsWrapped = createFieldValidator([requiredValidator()])

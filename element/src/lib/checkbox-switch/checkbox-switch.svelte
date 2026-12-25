@@ -5,7 +5,7 @@
 
   import {
     BUTTON_LEVEL_OUTLINE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -13,7 +13,7 @@
     normalizeArray,
     mergeProperties,
     wrapOnKeyPress,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     allowSwitch,

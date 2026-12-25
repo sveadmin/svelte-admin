@@ -1,12 +1,12 @@
 <script lang="ts">
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Input,
     InputWrapped,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     formattedLabel,

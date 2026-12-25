@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import {
   createOptionStore,
-} from '$lib/option/index.js'
+} from '#lib/option/index.js'
 
 import {
   data,

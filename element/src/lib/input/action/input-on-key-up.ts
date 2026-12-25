@@ -1,15 +1,15 @@
 import {
   KEY_ALLOWED_KEYS,
   KEY_UNMATCHED,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   KeyMap,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   keyMapParser,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 export function prepareInputOnKeyUp(
   keyMap: KeyMap,

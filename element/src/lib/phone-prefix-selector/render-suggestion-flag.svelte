@@ -5,7 +5,7 @@
 
   import type {
     OptionStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import './country-dropdown.css'
 

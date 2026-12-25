@@ -2,19 +2,19 @@ import type {
   Option,
   OptionStore,
   SveadminComponent
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ClusterDisplayProps,
-} from '$lib/cluster/index.js'
+} from '#lib/cluster/index.js'
 
 import type {
   DropdownSearchInputProps,
-} from '$lib/dropdown-search/types.js'
+} from '#lib/dropdown-search/types.js'
 
 import type {
   NumberInputProps,
-} from '$lib/number-input/types.js'
+} from '#lib/number-input/types.js'
 
 export const COMPONENT_CURRENCY_INPUT = 'currency-input'
 

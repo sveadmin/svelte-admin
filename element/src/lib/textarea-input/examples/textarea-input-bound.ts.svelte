@@ -1,15 +1,15 @@
 <script lang="ts">
   import {
     TextareaDisplay,
-  } from '$lib/textarea-display/index.js'
+  } from '#lib/textarea-display/index.js'
 
   import {
     TextareaInput,
-  } from '$lib/textarea-input/index.js'
+  } from '#lib/textarea-input/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   let boundValueNoDefault = $state(''),
     boundValueNoDefaultChildren = $state('Set <h1>HTML</h1> string as value'),

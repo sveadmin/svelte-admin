@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import type {
   SveadminComponent,
   SveadminComponentMask,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   prepareMaskPartReducer,
@@ -11,7 +11,7 @@ import {
 
 import {
   COMPONENT_LITERAL,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import {
   COMPONENT_DATE,
@@ -41,15 +41,15 @@ import {
   TIME_MINUTE_2DIGIT,
   TIME_SECOND_2DIGIT,
   TIME_ZONE_NAME_SHORT_OFFSET,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import {
   TEXT_DISPLAY_TYPE_NUMBER,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import {
   COMPONENT_TEXT_DISPLAY,
-} from '$lib/text-display/types.js'
+} from '#lib/text-display/types.js'
 
 describe('Test mask part reducer', async () => {
   it('Non-expanding non-date parts are returned as they are added', async () => {

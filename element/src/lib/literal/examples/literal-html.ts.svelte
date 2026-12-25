@@ -2,11 +2,11 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 </script>
 
 <GridContainer class="demopage-grid">

@@ -6,11 +6,11 @@
 
   import type {
     OptionStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   export {
     renderSuggestionPrefix

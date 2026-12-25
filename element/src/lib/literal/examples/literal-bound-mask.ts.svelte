@@ -2,19 +2,19 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     ordinalEn,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     COMPONENT_TEXT_DISPLAY,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   let boundMaskPrefix = $state('Mask can also ')
   let boundMaskSuffix = $state(' be bound')

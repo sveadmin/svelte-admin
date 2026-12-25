@@ -4,7 +4,7 @@ import type {
   DATE_INPUT_TYPE_DATE_TIME,
   DATE_INPUT_TYPE_TIME,
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import { COMPONENT_DAY } from './day-types.js'
 import { COMPONENT_DAY_PERIOD } from './day-period-types.js'

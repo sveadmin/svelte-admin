@@ -1,17 +1,17 @@
 <script lang="ts">
   import {
     TextareaDisplay,
-  } from '$lib/textarea-display/index.js'
+  } from '#lib/textarea-display/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
 </script>
 

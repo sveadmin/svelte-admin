@@ -5,7 +5,7 @@ import type {
 import type {
   OptionStore,
   ValueHelperStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareSetCaseCorrectValue(
   valueStore: OptionStore,

@@ -1,11 +1,11 @@
 <script module lang="ts">
   import {
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import type {
     ImageWrappedDisplayProps,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   export {
     renderAccordionControl

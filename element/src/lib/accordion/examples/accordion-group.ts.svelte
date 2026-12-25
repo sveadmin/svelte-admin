@@ -4,7 +4,7 @@
     Accordion,
     AccordionGroup,
     type AccordionStore,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   let openStates: AccordionStore[] = $state([
       {isOpen: true},

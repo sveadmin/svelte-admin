@@ -2,7 +2,7 @@
 
 import {
   prepareDistributeValue,
-} from '$lib/input/helper/index.js'
+} from '#lib/input/helper/index.js'
 
 export function prepareParsePastedValue (
   allowedInputKeys?: string[],

@@ -4,7 +4,7 @@ import type {
 
 import type {
   SveadminElementConfig,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type{
   ComponentStore,

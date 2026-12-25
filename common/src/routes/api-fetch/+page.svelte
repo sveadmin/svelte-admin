@@ -3,15 +3,15 @@
     type ApiFetchConstructor,
     METHOD_GET,
     prepareApiFetch,
-  } from '$lib/api-fetch/index.js'
+  } from '#lib/api-fetch/index.js'
 
   import {
     loader,
-  } from '$lib/loader/index.js'
+  } from '#lib/loader/index.js'
 
   import {
     status,
-  } from '$lib/status/index.js'
+  } from '#lib/status/index.js'
 
   const apiFetchConstructor : ApiFetchConstructor = {
     loader,

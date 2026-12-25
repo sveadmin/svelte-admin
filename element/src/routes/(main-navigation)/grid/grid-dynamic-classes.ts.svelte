@@ -4,7 +4,7 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   const classes = $state(['grid-span-12'])
 

@@ -16,15 +16,15 @@ import type {
   OptionStore,
   SizeOptional,
   StyleOptional
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ButtonInputProps,
-} from '$lib/button/index.js'
+} from '#lib/button/index.js'
 
 import type {
   ImageWrappedDisplayProps,
-} from '$lib/image/index.js'
+} from '#lib/image/index.js'
 
 export interface TagProps extends 
   AriaOptional,

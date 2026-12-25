@@ -1,17 +1,17 @@
 <script lang="ts">
   import {
     CurrencyInput,
-  } from '$lib/currency-input/index.js'
+  } from '#lib/currency-input/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 </script>
 
 <GridLine>

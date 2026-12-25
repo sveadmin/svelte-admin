@@ -1,6 +1,6 @@
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   DateTimeCommonProps,

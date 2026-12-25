@@ -1,16 +1,16 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
-  import SimpleLiteral from '$lib/literal/examples/literal.ts.svelte'
-  import LiteralMask from '$lib/literal/examples/literal-mask.ts.svelte'
-  import LiteralBound from '$lib/literal/examples/literal-bound.ts.svelte'
-  import LiteralBoundMask from '$lib/literal/examples/literal-bound-mask.ts.svelte'
-  import LiteralNumberFormat from '$lib/literal/examples/number.ts.svelte'
-  import LiteralCurrencyFormat from '$lib/literal/examples/currency.ts.svelte'
-  import LiteralDateFormat from '$lib/literal/examples/date.ts.svelte'
-  import LiteralHtml from '$lib/literal/examples/literal-html.ts.svelte'
+  import SimpleLiteral from '#lib/literal/examples/literal.ts.svelte'
+  import LiteralMask from '#lib/literal/examples/literal-mask.ts.svelte'
+  import LiteralBound from '#lib/literal/examples/literal-bound.ts.svelte'
+  import LiteralBoundMask from '#lib/literal/examples/literal-bound-mask.ts.svelte'
+  import LiteralNumberFormat from '#lib/literal/examples/number.ts.svelte'
+  import LiteralCurrencyFormat from '#lib/literal/examples/currency.ts.svelte'
+  import LiteralDateFormat from '#lib/literal/examples/date.ts.svelte'
+  import LiteralHtml from '#lib/literal/examples/literal-html.ts.svelte'
 </script>
 
 <Accordion>

@@ -1,17 +1,17 @@
 <script lang="ts">
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     TextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 </script>
 
 <h2>Text input</h2>

@@ -1,11 +1,11 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
-  import TextInputSimple from '$lib/text-input/examples/text-input-simple.svelte'
-  import TextInputValidation from '$lib/text-input/examples/text-input-validation.svelte'
-  import TextInputValueBinding from '$lib/text-input/examples/text-input-value-binding.svelte'
-  import TextWrappedInput from '$lib/text-input/examples/text-input-wrapped.svelte'
+  } from '#lib/accordion/index.js'
+  import TextInputSimple from '#lib/text-input/examples/text-input-simple.svelte'
+  import TextInputValidation from '#lib/text-input/examples/text-input-validation.svelte'
+  import TextInputValueBinding from '#lib/text-input/examples/text-input-value-binding.svelte'
+  import TextWrappedInput from '#lib/text-input/examples/text-input-wrapped.svelte'
 </script>
 
 <Accordion>

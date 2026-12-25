@@ -1,23 +1,23 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_SIGN_DISPLAY_ALWAYS,
     NUMBER_UNIT_DISPLAY_LONG,
     NUMBER_UNIT_DISPLAY_NARROW,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     UnitDisplay,
     UnitDisplayWrapped,
-  } from '$lib/unit-display/index.js'
+  } from '#lib/unit-display/index.js'
 </script>
 
 <Accordion>

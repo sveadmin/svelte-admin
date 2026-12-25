@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -9,19 +9,19 @@
     dataParser,
     normalizeArray,
     normalizeIcon,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     Button
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import type {
     ButtonInputProps
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import type {
     ImageWrappedDisplayProps
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import type {
     TagProps,

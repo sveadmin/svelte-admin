@@ -5,29 +5,29 @@
   import {
     normalizeArray,
     wrapOnMouseAction,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     NUMBER_ROUNDING_MODE_TRUNC,
     NUMBER_STYLE_DECIMAL,
     TEXT_DISPLAY_TYPE_NUMBER,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     parseLiteralShortCuts,
     prepareCopyValue,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     TextDisplayPart,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     UnitDisplayProps,
     UnitWrappedDisplayProps,
   } from './types.js'
 
-  import '$lib/number-display/number-display.css'
+  import '#lib/number-display/number-display.css'
 
   let {
     class: classList = $bindable([]),

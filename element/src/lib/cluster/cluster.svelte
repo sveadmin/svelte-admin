@@ -17,37 +17,37 @@
   import type {
     ElementInstance,
     SveadminComponent,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     dataParser,
     mergeProperties,
     wrapOnEvent,
     wrapOnFocus,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     createComponentStore,
     defaultComponents,
-  } from '$lib/component/index.js'
+  } from '#lib/component/index.js'
 
   import type {
     ComponentButton,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     InputError,
     prepareOnBlur,
     prepareOnFocus,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     prepareMaskPartReducer,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     createValueHelperStore,
-  } from '$lib/value-helper/index.js'
+  } from '#lib/value-helper/index.js'
 
   import type {
     ClusterDisplayProps,

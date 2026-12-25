@@ -2,44 +2,44 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     CheckboxSwitch,
-  } from '$lib/checkbox-switch/index.js'
+  } from '#lib/checkbox-switch/index.js'
 
   import {
     CountrySelector,
-  } from '$lib/country-selector/index.js'
+  } from '#lib/country-selector/index.js'
 
   import type {
     maskPartReducerFunction,
-  } from '$lib/cluster/types.js'
+  } from '#lib/cluster/types.js'
 
   import {
     DropdownSearch,
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import {
     preparePushExtraCharactersToNext,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     NumberInput,
-  } from '$lib/number-input/index.js';
+  } from '#lib/number-input/index.js';
 
   import {
     TextDisplay,
-  } from '$lib/text-display/index.js';
+  } from '#lib/text-display/index.js';
 
   import {
     TextInput,
     TextWrappedInput,
-  } from '$lib/text-input/index.js';
+  } from '#lib/text-input/index.js';
 
   import { addressLine1Config } from './config/address-line1.js'
   import { ageConfig } from './config/age.js'

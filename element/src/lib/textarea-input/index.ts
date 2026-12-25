@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import TextareaInput from './textarea-input.svelte'
 import TextareaWrappedInput from './textarea-wrapped-input.svelte'

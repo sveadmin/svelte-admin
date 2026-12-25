@@ -21,7 +21,7 @@ import type {
   CheckboxSwitchFalseHintProps,
   CheckboxSwitchLabelProps,
   CheckboxSwitchTrueHintProps
-} from '$lib/checkbox-switch/index.js'
+} from '#lib/checkbox-switch/index.js'
 
 export const COMPONENT_CHECKBOX = 'checkbox'
 

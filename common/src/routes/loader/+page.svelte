@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     loader,
-  } from '$lib/loader/index.js'
+  } from '#lib/loader/index.js'
 
   let keys: string[] = $state([])
 

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   prepareParseDateFormat,
@@ -15,11 +15,11 @@ import {
   COMPONENT_SECOND,
   COMPONENT_TIME,
   COMPONENT_YEAR,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import {
   COMPONENT_LITERAL,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 describe('Test parsing strings into mask', () => {
   it('It parses ISO format', async () => {

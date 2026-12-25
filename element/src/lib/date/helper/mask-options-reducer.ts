@@ -1,10 +1,10 @@
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   COMPONENT_LITERAL,
-} from '$lib/literal/types.js'
+} from '#lib/literal/types.js'
 
 import {
   COMPONENT_DAY,

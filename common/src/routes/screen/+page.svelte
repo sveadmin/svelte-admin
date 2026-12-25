@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     setupScreens,
-  } from '$lib/screen/index.js'
+  } from '#lib/screen/index.js'
 
   import LeftComponent from './left.svelte'
 

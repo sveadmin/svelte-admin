@@ -11,27 +11,27 @@ import type {
   ClassListOptional,
   StyleOptional,
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ButtonInputProps,
   ComponentButton,
-} from '$lib/button/index.js'
+} from '#lib/button/index.js'
 
 import type {
   ComponentImageWrapped,
   ImageWrappedDisplayProps,
-} from '$lib/image/index.js'
+} from '#lib/image/index.js'
 
 import type {
   ComponentTextDisplay,
   TextDisplayProps,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 import type {
   ComponentTextInput,
   TextInputProps,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 export const COMPONENT_PASSWORD_INPUT = 'password-input'
 

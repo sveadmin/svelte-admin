@@ -6,12 +6,12 @@ import {
   CONTROL_INPUT_TYPE_BUTTON,
   CONTROL_INPUT_TYPE_RESET,
   CONTROL_INPUT_TYPE_SUBMIT,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   SveadminComponent,
   ValueHelperStore
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareValueParser(valueHelper: ValueHelperStore) : (
   aggregator: {[key: number] : number},

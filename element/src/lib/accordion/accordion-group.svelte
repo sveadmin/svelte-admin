@@ -5,7 +5,7 @@
 
   import {
     normalizeArray,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import type {
     AccordionGroupProps,

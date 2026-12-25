@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Form from '$lib/form/examples/form.svelte'
+  import Form from '#lib/form/examples/form.svelte'
 </script>
 
 <Form />

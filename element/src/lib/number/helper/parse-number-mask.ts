@@ -1,7 +1,7 @@
 import type {
   SveadminComponent,
   SveadminComponentMask,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   TEXT_DISPLAY_TYPE_NUMBER,
@@ -13,7 +13,7 @@ import type {
 
 import {
   parseLiteralShortCuts,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 export function parseNumberMask(
   mask: SveadminComponentMask | undefined,

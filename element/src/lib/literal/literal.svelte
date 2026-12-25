@@ -5,9 +5,9 @@
 
   import type {
     SveadminComponentMask,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
   
-  import * as translations from '$lib/date/translation/index.js'
+  import * as translations from '#lib/date/translation/index.js'
 
   import type {
     LiteralDisplayProps,

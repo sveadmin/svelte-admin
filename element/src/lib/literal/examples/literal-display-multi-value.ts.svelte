@@ -2,15 +2,15 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     COMPONENT_TEXT_DISPLAY,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   const splitMask = [
     'Part1: ',

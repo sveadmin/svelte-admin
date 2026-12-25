@@ -1,6 +1,6 @@
 import type {
   ValueHelperStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareClear(valueHelper: ValueHelperStore, dynamicPartMap: {[key: number] : number} = $state({})) : (event?: Event) => boolean {
   return (event?: Event) : boolean => {

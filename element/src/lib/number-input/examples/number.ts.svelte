@@ -1,22 +1,22 @@
 <script lang="ts">
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     NumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   let value : number | null = $state(123.45),
     valueSmall : number = $state(123456.78),

@@ -1,11 +1,11 @@
 import type {
   ElementInstance,
   ValueHelperStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   focusNext,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 export const prepareToggleFocus = (valueHelper: ValueHelperStore, instance: ElementInstance) => {
   return (event?: Event) : boolean => {

@@ -1,20 +1,20 @@
 <script lang="ts">
   import {
     COMPONENT_BUTTON,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     ClusterWrapped,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     COMPONENT_TEXT_INPUT,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   const possibleClasses = ['cluster-wrap-first', 'cluster-wrap-second', 'cluster-wrap-third'],
     possibleColors = ['red', 'green', 'blue']

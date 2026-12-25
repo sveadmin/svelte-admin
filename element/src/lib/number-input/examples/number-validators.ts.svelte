@@ -7,16 +7,16 @@
 
   import type {
     maskPartReducerFunction,
-  } from '$lib/cluster/types.js'
+  } from '#lib/cluster/types.js'
 
   import {
     NumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   let lowerBoundary: number = $state(0),
     upperBoundary: number = $state(10),

@@ -1,11 +1,11 @@
 import {
   COMPONENT_TEXT_DISPLAY_WRAPPED,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 import type {
   ComponentTextDisplayWrapped,
   TextWrappedDisplayProps,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 export const monthDividerGenerator = (options: TextWrappedDisplayProps = {}) : ComponentTextDisplayWrapped => {
   return {

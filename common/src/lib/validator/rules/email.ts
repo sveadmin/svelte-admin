@@ -2,7 +2,7 @@ import { i18n } from '../../i18n/index.js'
 
 import {
   IS_VALIDATED_VALUE_ADDED,
-} from '$lib/config.js'
+} from '#lib/config.js'
 
 import { INVALID_EMAIL } from '../errors.js'
 

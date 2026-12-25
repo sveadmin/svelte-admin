@@ -1,10 +1,10 @@
 import {
   COMPONENT,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   COMPONENT_LITERAL,
@@ -14,21 +14,21 @@ import {
   COMPONENT_DATE,
   COMPONENT_DATE_TIME,
   COMPONENT_TIME,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import type {
   ComponentDate,
   ComponentDateTime,
   ComponentTime,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import {
   TEXT_DISPLAY_TYPE_NUMBER,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import {
   COMPONENT_TEXT_DISPLAY,
-} from '$lib/text-display/types.js'
+} from '#lib/text-display/types.js'
 
 const placeholderToken = /\$\([^\)]*\)|'|"[^"]*"|'[^']*/g
 

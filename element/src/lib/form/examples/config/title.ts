@@ -4,11 +4,11 @@ import {
 
 import {
   getDisplayValueLabelOnly,
-} from '$lib/dropdown-search/index.js'
+} from '#lib/dropdown-search/index.js'
 
 import type {
   DropdownSearchInputProps,
-} from '$lib/dropdown-search/index.js'
+} from '#lib/dropdown-search/index.js'
 
 export const titleConfig : DropdownSearchInputProps = {
   data: {

@@ -1,8 +1,8 @@
-import { i18n } from '$lib/i18n/index.js'
+import { i18n } from '#lib/i18n/index.js'
 
 import {
   IS_VALIDATED_VALUE_ADDED
-} from '$lib/config.js'
+} from '#lib/config.js'
 
 import {
   DAY_DOES_NOT_MATCH_CRITERIA,

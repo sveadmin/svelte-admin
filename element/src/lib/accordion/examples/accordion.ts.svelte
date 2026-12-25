@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 </script>
 
 <Accordion>

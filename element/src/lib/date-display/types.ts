@@ -2,15 +2,15 @@ import type {
   ClassListOptional,
   StyleOptional,
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   DateCalendar
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import type {
   TextDisplayProps,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 export const COMPONENT_DATE_DISPLAY = 'date-display'
 

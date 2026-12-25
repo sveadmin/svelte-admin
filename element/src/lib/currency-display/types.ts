@@ -9,16 +9,16 @@ import type {
   OnClickOptional,
   StyleOptional,
   SveadminComponent
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   NumberDisplayProps,
-} from '$lib/number-display/types.js'
+} from '#lib/number-display/types.js'
 
 import type {
   NumberCurrencyDisplay,
   NumberCurrencySign,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 export const COMPONENT_CURRENCY_DISPLAY = 'currency-display'
 

@@ -6,19 +6,19 @@
 
   import type {
     ValueHelperStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     normalizeArray,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import type {
     ComponentLiteral
-  } from '$lib/literal/types.js'
+  } from '#lib/literal/types.js'
 
   import {
     optionConverterFractionDigits,
@@ -27,27 +27,27 @@
     optionConverterSignDisplay,
     optionConverterUseGrouping,
     optionConverterZeroPadded,
-  } from '$lib/number-display/index.js'
+  } from '#lib/number-display/index.js'
 
   import type {
     NumberDisplayProps,
-  } from '$lib/number-display/index.js'
+  } from '#lib/number-display/index.js'
 
   import {
     NUMBER_STYLE_DECIMAL,
-  } from '$lib/number/types.js'
+  } from '#lib/number/types.js'
 
   import type {
     NumberOptions,
-  } from '$lib/number/types.js'
+  } from '#lib/number/types.js'
 
   import {
     spreadOptions,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import type {
     TextInputPartText
-  } from '$lib/text-input/index.js';
+  } from '#lib/text-input/index.js';
 
 
   import type {

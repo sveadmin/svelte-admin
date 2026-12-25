@@ -1,12 +1,12 @@
 import {
   COMPONENT_DROPDOWN_SEARCH,
   getDisplayValueValueOnly,
-} from '$lib/dropdown-search/index.js'
+} from '#lib/dropdown-search/index.js'
 
 import type {
   ComponentDropdown,
   DropdownSearchInputProps,
-} from '$lib/dropdown-search/index.js'
+} from '#lib/dropdown-search/index.js'
 
 import { renderSuggestionMonth } from './render-suggestion-month.svelte'
 

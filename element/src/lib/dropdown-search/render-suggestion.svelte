@@ -6,7 +6,7 @@
 
   import type {
     OptionStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import * as translations from './translation/index.js'
   i18n.addMultipleLocales(translations)

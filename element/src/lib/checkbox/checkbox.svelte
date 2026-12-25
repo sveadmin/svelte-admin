@@ -2,7 +2,7 @@
   import {
     normalizeArray,
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import type {
     CheckboxInputProps,
@@ -10,13 +10,13 @@
  
   import {
     CheckboxSwitch,
-  } from '$lib/checkbox-switch/index.js'
+  } from '#lib/checkbox-switch/index.js'
  
   import type {
     CheckboxSwitchFalseHintProps,
     CheckboxSwitchLabelProps,
     CheckboxSwitchTrueHintProps,
-  } from '$lib/checkbox-switch/index.js'
+  } from '#lib/checkbox-switch/index.js'
 
   import {
     renderCheckboxLabel,

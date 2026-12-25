@@ -5,7 +5,7 @@
 
   import {
     Image
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import checkMark from './assets/check-mark.svg'
 </script>

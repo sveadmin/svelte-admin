@@ -4,7 +4,7 @@ import type {
 
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   AllowedDateTimeComponents,

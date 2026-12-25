@@ -15,11 +15,11 @@ import type {
   SveadminComponent,
   SveadminComponentMask,
   SveadminElementConfig,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ComponentStore,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 export const COMPONENT_CLUSTER = 'cluster'
 

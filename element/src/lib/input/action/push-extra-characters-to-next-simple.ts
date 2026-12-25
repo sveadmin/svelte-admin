@@ -4,7 +4,7 @@ import type {
 
 import {
   focusNext,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 export function preparePushExtraCharactersToNext(
   boundValue : Rune<string[]>,

@@ -5,7 +5,7 @@ import type {
 
 import type {
   SveadminElementConfig,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 // export type ComponentSnippet = Snippet<[
 //   SveadminElementConfig | undefined,

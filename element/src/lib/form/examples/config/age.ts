@@ -1,4 +1,4 @@
-import type { NumberInputProps } from '$lib/number-input/index.js'
+import type { NumberInputProps } from '#lib/number-input/index.js'
 
 export const ageConfig : NumberInputProps = {
   childrenConfig: {

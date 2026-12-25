@@ -1,9 +1,9 @@
 <script lang="ts">
   import {
     Accordion
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
-  import CurrencyInput from '$lib/currency-input/examples/currency-input.ts.svelte'
+  import CurrencyInput from '#lib/currency-input/examples/currency-input.ts.svelte'
 </script>
 
 <Accordion>

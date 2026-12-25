@@ -2,7 +2,7 @@
   import {
     createFieldValidator,
     requiredValidator,
-  } from '$lib/validator/index.js'
+  } from '#lib/validator/index.js'
 
   const validateRequired = createFieldValidator([requiredValidator()])
 

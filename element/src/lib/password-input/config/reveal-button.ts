@@ -1,15 +1,15 @@
 import {
   SIZE_MEDIUM,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   COMPONENT_BUTTON,
-} from '$lib/button/index.js'
+} from '#lib/button/index.js'
 
 import type {
   ComponentButton,
   ButtonInputProps,
-} from '$lib/button/index.js'
+} from '#lib/button/index.js'
 
 export function revealButton(options: ButtonInputProps) : ComponentButton {
   return {

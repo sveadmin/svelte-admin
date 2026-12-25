@@ -1,7 +1,7 @@
 import type {
   Option,
   OptionIndexed,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function mapOptions(options: Option[] = [], getKey: (option: Option) => string) : Map<string, OptionIndexed> {
   const optionsMapped: Map<string, OptionIndexed> = new Map()

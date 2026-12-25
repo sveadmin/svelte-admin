@@ -1,11 +1,11 @@
 <script module lang="ts">
   import {
     Input,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import type {
     InputProps,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   export {
     inputElement

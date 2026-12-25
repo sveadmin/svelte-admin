@@ -7,7 +7,7 @@ import {
 import type {
   AllowedDisplayMode,
   OptionStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareGetDisplayValue (displayMode: AllowedDisplayMode, values: OptionStore) : (value: string | number | null) => string | null {
   return (value: string | number | null) : string | null => {

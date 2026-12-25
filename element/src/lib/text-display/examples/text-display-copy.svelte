@@ -1,20 +1,20 @@
 <script lang="ts">
   import type {
     SveadminComponentMask,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     TEXT_DISPLAY_TYPE_NUMBER,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     TextDisplay,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   let boundValue : number = $state(123456.789)
   const mask : SveadminComponentMask = [

@@ -9,7 +9,7 @@ import type {
   OnMouseUpOptional,
   StyleOptional,
   Value,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export const COMPONENT_LINK = 'link'
 

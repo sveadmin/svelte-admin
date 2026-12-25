@@ -3,12 +3,12 @@
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_ROUNDING_MODE_CEIL,
@@ -16,11 +16,11 @@
     NUMBER_ROUNDING_MODE_TRUNC,
     NUMBER_SIGN_DISPLAY_ALWAYS,
     ordinalEn,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     NumberDisplay,
-  } from '$lib/number-display/index.js'
+  } from '#lib/number-display/index.js'
 
   let number1: number = $state(14312)
   let dynamicSuffix1 = $derived.by(() => ordinalEn(number1))

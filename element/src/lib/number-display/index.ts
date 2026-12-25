@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import NumberDisplay from './number-display.svelte'
 import NumberDisplayWrapped from './number-display-wrapped.svelte'

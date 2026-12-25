@@ -1,26 +1,26 @@
 <script lang="ts">
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import type {
     maskPartReducerFunction,
-  } from '$lib/cluster/types.js'
+  } from '#lib/cluster/types.js'
 
   import {
     NumberInput,
-  } from '$lib/number-input/index.js'
+  } from '#lib/number-input/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   /**
    * This is required for the tests to be able to run, as async loading of maskPartReducer makes the component render empty in tests

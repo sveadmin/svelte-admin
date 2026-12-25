@@ -1,4 +1,4 @@
-import type { CheckboxSwitchProps } from '$lib/checkbox-switch/index.js'
+import type { CheckboxSwitchProps } from '#lib/checkbox-switch/index.js'
 
 export const havePetsConfig : CheckboxSwitchProps = {
   data: {

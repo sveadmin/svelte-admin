@@ -5,12 +5,12 @@
 
   import {
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import type {
     AllowedSize,
     OptionStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import './country-dropdown.css'
 

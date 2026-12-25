@@ -1,32 +1,32 @@
 <script lang="ts">
   import {
     BUTTON_LEVEL_OUTLINE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     COMPONENT_BUTTON,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import type {
     ComponentButton,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     Cluster,
     ClusterWrapped,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import {
     COMPONENT_TEXT_INPUT,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import type {
     ComponentTextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import type {
     FlagInputProps,

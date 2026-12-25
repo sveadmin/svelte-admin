@@ -4,27 +4,27 @@
 
   import type {
     SveadminComponent,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     normalizeArray,
     mergeProperties,
     wrapOnMouseAction,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     parseLiteralShortCuts,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     NUMBER_ROUNDING_MODE_TRUNC,
     NUMBER_STYLE_DECIMAL,
     TEXT_DISPLAY_TYPE_NUMBER,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     prepareCopyValue,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import {
     getDecimalFractionRatio,

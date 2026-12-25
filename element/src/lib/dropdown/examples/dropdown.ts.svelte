@@ -3,29 +3,29 @@
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     createOptionStore,
-  } from '$lib/option/index.js'
+  } from '#lib/option/index.js'
 
   import {
     DropdownSearch,
     getDisplayValueDefault
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     data,
-  } from '$lib/dropdown-search/examples/config/options.js'
+  } from '#lib/dropdown-search/examples/config/options.js'
 
   const values = createOptionStore(
     data,

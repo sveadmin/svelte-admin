@@ -5,21 +5,21 @@
 
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     COMPONENT_LITERAL,
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     DATE_DAY_2DIGIT,
@@ -44,7 +44,7 @@
     COMPONENT_TIME,
     COMPONENT_WEEK,
     COMPONENT_YEAR,
-  } from '$lib/date/index.js'
+  } from '#lib/date/index.js'
 
   let language = $state(i18n.locale() ?? 'en_GB')
 

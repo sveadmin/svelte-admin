@@ -5,20 +5,20 @@
 
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     DateIntervalDisplay,
-  } from '$lib/date-interval-display/index.js'
+  } from '#lib/date-interval-display/index.js'
 
   let language = $state(i18n.locale() ?? 'en_GB')
 

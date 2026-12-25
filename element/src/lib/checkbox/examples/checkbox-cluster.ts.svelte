@@ -1,21 +1,21 @@
 <script lang="ts">
   import {
     Checkbox,
-  } from '$lib/checkbox/index.js'
+  } from '#lib/checkbox/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     TextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 </script>
 
 <GridLine>

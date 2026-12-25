@@ -9,17 +9,17 @@ import type {
   OnClickOptional,
   StyleOptional,
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   NumberSignDisplay,
   NumberUseGrouping,
   NumberRoundingMode,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import type {
   TextDisplayProps,
-} from '$lib/text-display/types.js'
+} from '#lib/text-display/types.js'
 
 export const COMPONENT_NUMBER_DISPLAY = 'number-display'
 

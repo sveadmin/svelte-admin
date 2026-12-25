@@ -10,7 +10,7 @@ import type {
   OnFocusOptional,
   SveadminComponent,
   SveadminElementConfig,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   AllowedButtonLevel,
@@ -30,11 +30,11 @@ import type {
   StyleOptional,
   TabIndexOptional,
   VisibleSize,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ImageWrappedDisplayProps,
-} from '$lib/image/index.js'
+} from '#lib/image/index.js'
 
 export const COMPONENT_BUTTON = 'button'
 

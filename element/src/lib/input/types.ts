@@ -17,15 +17,15 @@ import type {
   StyleOptional,
   SveadminComponent,
   SveadminElementConfig,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   TextInputProps,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 import type {
   ComponentLiteral,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 export const COMPONENT_INPUT = 'input'
 

@@ -32,7 +32,206 @@
       "svelte": "./dist/main.js",
       "default": "./dist/main.js"
     },
+    "./accordion": {
+      "default": "./dist/accordion/index.js",
+      "svelte": "./dist/accordion/index.js",
+      "types": "./dist/accordion/index.d.ts"
+    },
+    "./button": {
+      "default": "./dist/button/index.js",
+      "svelte": "./dist/button/index.js",
+      "types": "./dist/button/index.d.ts"
+    },
+    "./checkbox": {
+      "default": "./dist/checkbox/index.js",
+      "svelte": "./dist/checkbox/index.js",
+      "types": "./dist/checkbox/index.d.ts"
+    },
+    "./checkbox-switch": {
+      "default": "./dist/checkbox-switch/index.js",
+      "svelte": "./dist/checkbox-switch/index.js",
+      "types": "./dist/checkbox-switch/index.d.ts"
+    },
+    "./cluster": {
+      "default": "./dist/cluster/index.js",
+      "svelte": "./dist/cluster/index.js",
+      "types": "./dist/cluster/index.d.ts"
+    },
+    "./component": {
+      "default": "./dist/component/index.js",
+      "svelte": "./dist/component/index.js",
+      "types": "./dist/component/index.d.ts"
+    },
+    "./country-selector": {
+      "default": "./dist/country-selector/index.js",
+      "svelte": "./dist/country-selector/index.js",
+      "types": "./dist/country-selector/index.d.ts"
+    },
+    "./currency-display": {
+      "default": "./dist/currency-display/index.js",
+      "svelte": "./dist/currency-display/index.js",
+      "types": "./dist/currency-display/index.d.ts"
+    },
+    "./currency-input": {
+      "default": "./dist/currency-input/index.js",
+      "svelte": "./dist/currency-input/index.js",
+      "types": "./dist/currency-input/index.d.ts"
+    },
+    "./date": {
+      "default": "./dist/date/index.js",
+      "svelte": "./dist/date/index.js",
+      "types": "./dist/date/index.d.ts"
+    },
+    "./date-display": {
+      "default": "./dist/date-display/index.js",
+      "svelte": "./dist/date-display/index.js",
+      "types": "./dist/date-display/index.d.ts"
+    },
+    "./date-interval-display": {
+      "default": "./dist/date-interval-display/index.js",
+      "svelte": "./dist/date-interval-display/index.js",
+      "types": "./dist/date-interval-display/index.d.ts"
+    },
+    "./date-selector": {
+      "default": "./dist/date-selector/index.js",
+      "svelte": "./dist/date-selector/index.js",
+      "types": "./dist/date-selector/index.d.ts"
+    },
+    "./dropdown": {
+      "default": "./dist/dropdown/index.js",
+      "svelte": "./dist/dropdown/index.js",
+      "types": "./dist/dropdown/index.d.ts"
+    },
+    "./dropdown-multi": {
+      "default": "./dist/dropdown-multi/index.js",
+      "svelte": "./dist/dropdown-multi/index.js",
+      "types": "./dist/dropdown-multi/index.d.ts"
+    },
+    "./dropdown-search": {
+      "default": "./dist/dropdown-search/index.js",
+      "svelte": "./dist/dropdown-search/index.js",
+      "types": "./dist/dropdown-search/index.d.ts"
+    },
+    "./form": {
+      "default": "./dist/form/index.js",
+      "svelte": "./dist/form/index.js",
+      "types": "./dist/form/index.d.ts"
+    },
+    "./grid": {
+      "default": "./dist/grid/index.js",
+      "svelte": "./dist/grid/index.js",
+      "types": "./dist/grid/index.d.ts"
+    },
+    "./image": {
+      "default": "./dist/image/index.js",
+      "svelte": "./dist/image/index.js",
+      "types": "./dist/image/index.d.ts"
+    },
+    "./input": {
+      "default": "./dist/input/index.js",
+      "svelte": "./dist/input/index.js",
+      "types": "./dist/input/index.d.ts"
+    },
+    "./json": {
+      "default": "./dist/json/index.js",
+      "svelte": "./dist/json/index.js",
+      "types": "./dist/json/index.d.ts"
+    },
+    "./link": {
+      "default": "./dist/link/index.js",
+      "svelte": "./dist/link/index.js",
+      "types": "./dist/link/index.d.ts"
+    },
+    "./literal": {
+      "default": "./dist/literal/index.js",
+      "svelte": "./dist/literal/index.js",
+      "types": "./dist/literal/index.d.ts"
+    },
+    "./locale-selector": {
+      "default": "./dist/locale-selector/index.js",
+      "svelte": "./dist/locale-selector/index.js",
+      "types": "./dist/locale-selector/index.d.ts"
+    },
+    "./number": {
+      "default": "./dist/number/index.js",
+      "svelte": "./dist/number/index.js",
+      "types": "./dist/number/index.d.ts"
+    },
+    "./number-display": {
+      "default": "./dist/number-display/index.js",
+      "svelte": "./dist/number-display/index.js",
+      "types": "./dist/number-display/index.d.ts"
+    },
+    "./number-editor": {
+      "default": "./dist/number-editor/index.js",
+      "svelte": "./dist/number-editor/index.js",
+      "types": "./dist/number-editor/index.d.ts"
+    },
+    "./number-input": {
+      "default": "./dist/number-input/index.js",
+      "svelte": "./dist/number-input/index.js",
+      "types": "./dist/number-input/index.d.ts"
+    },
+    "./password-input": {
+      "default": "./dist/password-input/index.js",
+      "svelte": "./dist/password-input/index.js",
+      "types": "./dist/password-input/index.d.ts"
+    },
+    "./phone-prefix-selector": {
+      "default": "./dist/phone-prefix-selector/index.js",
+      "svelte": "./dist/phone-prefix-selector/index.js",
+      "types": "./dist/phone-prefix-selector/index.d.ts"
+    },
+    "./range-input": {
+      "default": "./dist/range-input/index.js",
+      "svelte": "./dist/range-input/index.js",
+      "types": "./dist/range-input/index.d.ts"
+    },
+    "./slider": {
+      "default": "./dist/slider/index.js",
+      "svelte": "./dist/slider/index.js",
+      "types": "./dist/slider/index.d.ts"
+    },
+    "./tag": {
+      "default": "./dist/tag/index.js",
+      "svelte": "./dist/tag/index.js",
+      "types": "./dist/tag/index.d.ts"
+    },
+    "./text-display": {
+      "default": "./dist/text-display/index.js",
+      "svelte": "./dist/text-display/index.js",
+      "types": "./dist/text-display/index.d.ts"
+    },
+    "./text-input": {
+      "default": "./dist/text-input/index.js",
+      "svelte": "./dist/text-input/index.js",
+      "types": "./dist/text-input/index.d.ts"
+    },
+    "./textarea-display": {
+      "default": "./dist/textarea-display/index.js",
+      "svelte": "./dist/textarea-display/index.js",
+      "types": "./dist/textarea-display/index.d.ts"
+    },
+    "./textarea-input": {
+      "default": "./dist/textarea-input/index.js",
+      "svelte": "./dist/textarea-input/index.js",
+      "types": "./dist/textarea-input/index.d.ts"
+    },
+    "./timer": {
+      "default": "./dist/timer/index.js",
+      "svelte": "./dist/timer/index.js",
+      "types": "./dist/timer/index.d.ts"
+    },
+    "./unit-display": {
+      "default": "./dist/unit-display/index.js",
+      "svelte": "./dist/unit-display/index.js",
+      "types": "./dist/unit-display/index.d.ts"
+    },
     "./package.json": "./package.json"
+  },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
   },
   "scripts": {
     "build": "vite build",
@@ -41,33 +240,34 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "dateformat" : "^5.0.3",
-    "dompurify": "^3.4.15",
-    "svelte": "^5.19.9",
-    "@sveltejs/kit": "^2.17.1",
-    "@sveadmin/common": "^0.6.0"
+    "dateformat" : "^5.0.5",
+    "dompurify": "^3.5.0",
+    "@sveadmin/common": "workspace:*"
+  },
+  "peerDependencies": {
+    "svelte": "^5.59.2"
   },
   "devDependencies": {
-    "@eslint/compat": "^1.2.5",
-    "@eslint/js": "^9.18.0",
-    "@sveltejs/adapter-node": "^5.2.11",
-    "@sveltejs/kit": "^2.17.1",
-    "@sveltejs/package": "^2.3.10",
-    "@sveltejs/vite-plugin-svelte": "^5.0.3",
-    "@testing-library/jest-dom": "^6.6.3",
-    "@testing-library/svelte": "^5.2.4",
-    "@testing-library/user-event": "^14.6.1",
-    "eslint": "^9.20.0",
-    "eslint-plugin-svelte": "^2.46.1",
-    "globals": "^15.14.0",
-    "jsdom": "^25.0.1",
-    "publint": "^0.3.4",
-    "svelte": "^5.19.9",
-    "svelte-check": "^4.1.4",
-    "typescript": "^5.7.3",
-    "typescript-eslint": "^8.20.0",
-    "@vitejs/plugin-basic-ssl": "2.0.0",
-    "vite": "^6.1.0",
-    "vitest": "^3.0.5"
+    "@eslint/compat": "^2.1.1",
+    "@eslint/js": "^10.0.1",
+    "@sveltejs/adapter-node": "^6.0.6",
+    "@sveltejs/kit": "^3.4.1",
+    "@sveltejs/package": "^3.0.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/svelte": "^5.4.2",
+    "@testing-library/user-event": "^14.6.13",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-svelte": "^3.24.1",
+    "globals": "^17.14.0",
+    "jsdom": "^31.0.1",
+    "publint": "^0.3.25",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.8",
+    "typescript": "^6.0.0",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

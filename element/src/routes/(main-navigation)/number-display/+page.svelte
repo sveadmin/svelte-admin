@@ -1,10 +1,10 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
-  import Number from '$lib/number-display/examples/number.ts.svelte'
-  import NumberWrapped from '$lib/number-display/examples/number-wrapped.ts.svelte'
+  import Number from '#lib/number-display/examples/number.ts.svelte'
+  import NumberWrapped from '#lib/number-display/examples/number-wrapped.ts.svelte'
 </script>
 
 <Accordion>

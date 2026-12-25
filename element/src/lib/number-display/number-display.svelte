@@ -1,18 +1,18 @@
 <script lang="ts">
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import TextDisplay from '$lib/text-display/text-display.svelte'
+  import TextDisplay from '#lib/text-display/text-display.svelte'
 
   import {
     NUMBER_STYLE_DECIMAL,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     parseNumberMask,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import type {
     NumberOptions,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import type {
     NumberDisplayProps,

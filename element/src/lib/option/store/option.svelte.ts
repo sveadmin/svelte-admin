@@ -3,7 +3,7 @@ import type {
   OptionData,
   OptionIndexed,
   OptionStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   lookupOptions,

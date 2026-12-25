@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import CurrencyDisplay from './currency-display.svelte'
 import CurrencyDisplayWrapped from './currency-display-wrapped.svelte'

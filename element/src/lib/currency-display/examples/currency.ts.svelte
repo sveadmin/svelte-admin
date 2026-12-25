@@ -2,21 +2,21 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_SIGN_DISPLAY_ALWAYS,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     CurrencyDisplay,
-  } from '$lib/currency-display/index.js'
+  } from '#lib/currency-display/index.js'
 
   import {
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 </script>
 
 <GridContainer>

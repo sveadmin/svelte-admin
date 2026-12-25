@@ -16,8 +16,8 @@ import type {
   StyleOptional,
   TabIndexOptional,
   VisibleSize,
-} from '$lib/types.js'
-import type { AriaOptional, IsAttachedOnLeftOptional, IsAttachedOnRightOptional } from '$lib/component-common-properties.js';
+} from '#lib/types.js'
+import type { AriaOptional, IsAttachedOnLeftOptional, IsAttachedOnRightOptional } from '#lib/component-common-properties.js';
 
 export const COMPONENT_IMAGE = 'image'
 

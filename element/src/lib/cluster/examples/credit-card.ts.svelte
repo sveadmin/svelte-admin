@@ -5,49 +5,49 @@
 
   import type {
     SveadminComponentMask,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     monthDividerGenerator,
     monthSelectorTwoDigitGenerator,
     yearGenerator,
-  } from '$lib/date-selector/index.js'
+  } from '#lib/date-selector/index.js'
 
   import type {
     ComponentDropdown
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import type {
     ComponentImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import {
     COMPONENT_TEXT_DISPLAY_WRAPPED,
     TextDisplayWrapped,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     ComponentTextDisplayWrapped,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     ComponentTextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import type {
     maskPartReducerFunction,

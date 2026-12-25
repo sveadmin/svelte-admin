@@ -4,24 +4,24 @@ import type {
 
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   joinerFunction,
   maskPartReducerFunction,
-} from '$lib/cluster/index.js';
+} from '#lib/cluster/index.js';
 
 import type {
   NumberDisplayProps,
-} from '$lib/number-display/index.js';
+} from '#lib/number-display/index.js';
 
 import {
   TextInput,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 import type {
   TextInputProps,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 export const COMPONENT_NUMBER_INPUT = 'number-input'
 

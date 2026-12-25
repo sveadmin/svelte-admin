@@ -2,7 +2,7 @@ import type {
   splitterFunction,
   SveadminComponent,
   SveadminComponentMask,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   COMPONENT_LITERAL,
@@ -23,20 +23,20 @@ import {
   COMPONENT_WEEK,
   COMPONENT_WEEKDAY, 
   COMPONENT_YEAR,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import type {
   DateTimeDefinitions,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import {
   formatNumber,
   TEXT_DISPLAY_TYPE_NUMBER,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import {
   COMPONENT_TEXT_DISPLAY,
-} from '$lib/text-display/types.js'
+} from '#lib/text-display/types.js'
 
 import {
   prepareMaskPartReducer,

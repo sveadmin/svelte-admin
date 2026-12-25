@@ -32,16 +32,56 @@
       "svelte": "./dist/main.js",
       "default": "./dist/main.js"
     },
+    "./api-fetch": {
+      "types": "./dist/api-fetch/index.d.ts",
+      "svelte": "./dist/api-fetch/index.js",
+      "default": "./dist/api-fetch/index.js"
+    },
+    "./external-data": {
+      "types": "./dist/external-data/index.d.ts",
+      "svelte": "./dist/external-data/index.js",
+      "default": "./dist/external-data/index.js"
+    },
+    "./i18n": {
+      "types": "./dist/i18n/index.d.ts",
+      "svelte": "./dist/i18n/index.js",
+      "default": "./dist/i18n/index.js"
+    },
+    "./json-api": {
+      "types": "./dist/json-api/index.d.ts",
+      "svelte": "./dist/json-api/index.js",
+      "default": "./dist/json-api/index.js"
+    },
+    "./loader": {
+      "types": "./dist/loader/index.d.ts",
+      "svelte": "./dist/loader/index.js",
+      "default": "./dist/loader/index.js"
+    },
     "./noop": {
-      "types": "./dist/noop/index.d.ts"
+      "types": "./dist/noop/index.d.ts",
+      "svelte": "./dist/noop/index.js",
+      "default": "./dist/noop/index.js"
     },
     "./router": {
-      "types": "./dist/router/index.d.ts"
+      "types": "./dist/router/index.d.ts",
+      "svelte": "./dist/router/index.js",
+      "default": "./dist/router/index.js"
+    },
+    "./status": {
+      "types": "./dist/status/index.d.ts",
+      "svelte": "./dist/status/index.js",
+      "default": "./dist/status/index.js"
     },
     "./validator": {
-      "types": "./dist/validator/index.d.ts"
+      "types": "./dist/validator/index.d.ts",
+      "svelte": "./dist/validator/index.js",
+      "default": "./dist/validator/index.js"
     },
     "./package.json": "./package.json"
+  },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
   },
   "scripts": {
     "build": "vite build",
@@ -49,29 +89,28 @@
     "package": "svelte-kit sync && svelte-package && publint",
     "test": "vitest run"
   },
-  "dependencies": {
-    "svelte": "^5.56.0",
-    "@sveltejs/kit": "^2.17.1"
+  "peerDependencies": {
+    "svelte": "^5.59.2"
   },
   "devDependencies": {
-    "@eslint/compat": "^1.2.5",
-    "@eslint/js": "^9.18.0",
-    "@sveltejs/adapter-node": "^5.2.11",
-    "@sveltejs/kit": "^2.17.1",
-    "@sveltejs/package": "^2.3.10",
-    "@sveltejs/vite-plugin-svelte": "^5.0.3",
-    "@testing-library/jest-dom": "^6.6.3",
-    "@testing-library/svelte": "^5.2.4",
-    "eslint": "^9.20.0",
-    "eslint-plugin-svelte": "^2.46.1",
-    "globals": "^15.14.0",
-    "jsdom": "^25.0.1",
-    "publint": "^0.3.4",
-    "svelte": "^5.56.0",
-    "svelte-check": "^4.1.4",
-    "typescript": "^5.7.3",
-    "typescript-eslint": "^8.20.0",
-    "vite": "^6.1.0",
-    "vitest": "^3.0.5"
+    "@eslint/compat": "^2.1.1",
+    "@eslint/js": "^10.0.1",
+    "@sveltejs/adapter-node": "^6.0.6",
+    "@sveltejs/kit": "^3.4.1",
+    "@sveltejs/package": "^3.0.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/svelte": "^5.4.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-svelte": "^3.24.1",
+    "globals": "^17.14.0",
+    "jsdom": "^31.0.1",
+    "publint": "^0.3.25",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.8",
+    "typescript": "^6.0.0",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

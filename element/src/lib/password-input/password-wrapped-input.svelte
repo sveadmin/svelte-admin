@@ -8,11 +8,11 @@
 
   import {
     ClusterWrapped,
-  } from '$lib/cluster/index.js';
+  } from '#lib/cluster/index.js';
 
   import {
     mergeProperties,
-  } from '$lib/helper/index.js';
+  } from '#lib/helper/index.js';
 
   let {
     childrenConfig = $bindable({}),

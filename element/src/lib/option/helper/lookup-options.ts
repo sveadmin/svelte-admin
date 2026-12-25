@@ -1,7 +1,7 @@
 import type {
   OptionIndexed,
   OptionStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function lookupOptions (
   value: string | number | null,

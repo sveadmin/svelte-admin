@@ -1,27 +1,27 @@
 <script lang="ts">
   import {
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
   
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
   
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import {
     COMPONENT_COUNTRY_SELECTOR,
     countryOptions as defaultContryOptions,
     CountrySelector,
     renderSuggestionFlag,
-  } from '$lib/country-selector/index.js'
+  } from '#lib/country-selector/index.js'
 
   import {
     COMPONENT_TEXT_DISPLAY_WRAPPED,
-  } from '$lib/text-display/index.js';
+  } from '#lib/text-display/index.js';
 
   const countryOptions = defaultContryOptions.filter(value => ['FR', 'BE', 'DE', 'ES'].indexOf(value.value) > -1)
 

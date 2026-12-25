@@ -1,30 +1,30 @@
 <script lang="ts">
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import type {
     ComponentTextDisplayWrapped,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     ComponentTextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import { ipAddressTripletDividerGenerator } from './config/ip-address-triplet-divider.js'
   import { ipAddressTripletGenerator } from './config/ip-address-triplet.js'

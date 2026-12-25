@@ -1,10 +1,10 @@
 import type {
   KeyMap,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   continueOnKeyEvent
-} from '$lib/input/index.js'
+} from '#lib/input/index.js'
 
 export function allowCopyPaste(
   keyMap: KeyMap = {}

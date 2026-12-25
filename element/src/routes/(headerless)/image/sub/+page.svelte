@@ -1,12 +1,12 @@
 <script lang="ts">
   import {
     Image,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import type {
     SizeDefinition,
     SourceSetDefinition,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import logoRasterized from '../assets/logo.png'
   import logoRasterized240 from '../assets/logo-240.png'

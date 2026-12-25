@@ -14,23 +14,23 @@ import type {
   SizeOptional,
   StyleOptional,
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   LiteralDisplayProps,
   ComponentLiteral,
-} from '$lib/literal/types.js'
+} from '#lib/literal/types.js'
 
 import type {
   ComponentDate,
   ComponentDateTime,
   ComponentDateTimeObjects,
   ComponentTime,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import type {
   ComponentNumberDisplay,
-} from '$lib/number-display/types.js'
+} from '#lib/number-display/types.js'
 
 export const COMPONENT_TEXT_DISPLAY = 'text'
 

@@ -1,31 +1,31 @@
 <script lang="ts">
   import {
     TEXT_INPUT_TYPE_TEXT,
-  } from '$lib/types.js';
+  } from '#lib/types.js';
 
   import type {
     CountrySelectorProps,
-  } from '$lib/country-selector/index.js'
+  } from '#lib/country-selector/index.js'
 
   import {
     mergeStyles,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     COMPONENT_IMAGE_WRAPPED,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import type {
     ComponentImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js'
+  } from '#lib/cluster/index.js'
 
   import type {
     TextInputPartText,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
 
   let {

@@ -1,7 +1,7 @@
 import type {
   KeyMap,
   ParsedKeyMap,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export const keyMapParser = (keyMap: KeyMap | {[key: string] : ParsedKeyMap}, triggerOnKeydown: boolean = false) : ParsedKeyMap[] => {
   return Object.keys(keyMap).reduce(

@@ -1,6 +1,6 @@
 import type {
   Option,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function sortByLabel(a: Option, b: Option) {
   const labelA = a.label.toUpperCase()

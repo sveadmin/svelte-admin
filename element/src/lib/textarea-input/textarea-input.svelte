@@ -1,5 +1,5 @@
 <script lang="ts">
-import { browser, dev } from '$app/environment'
+import { browser, dev } from '$app/env'
 
   import {
     onMount,
@@ -11,12 +11,12 @@ import { browser, dev } from '$app/environment'
 
   import {
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import type {
     KeyMap,
     ValueHelperStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -28,24 +28,24 @@ import { browser, dev } from '$app/environment'
     mergeProperties,
     wrapOnMouseAction,
     wrapOnInit,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     prepareInputOnInit,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import type {
     LiteralDisplayProps,
     ComponentLiteral,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     prepareCopyValue,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     TextareaInputProps,

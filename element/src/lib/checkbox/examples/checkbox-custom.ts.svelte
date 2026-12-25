@@ -1,15 +1,15 @@
 <script lang="ts">
   import {
     Checkbox,
-  } from '$lib/checkbox/index.js'
+  } from '#lib/checkbox/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import logoVector from './assets/logo.svg'
 </script>

@@ -1,7 +1,7 @@
 import type {
   Icon,
   IconProperty,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function normalizeIcon(icon: IconProperty) : Icon[] | undefined {
   if (!icon) {

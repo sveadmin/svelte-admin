@@ -1,10 +1,10 @@
 import {
   focusNext,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 import {
   SELECTION_INPUT_TYPE_CHECKBOX,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 const checkboxCheckedValues = [
   '1',

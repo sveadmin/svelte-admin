@@ -1,21 +1,21 @@
 <script lang="ts">
   import type {
     SveadminComponentMask,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     COMPONENT_LITERAL,
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     COMPONENT_TEXT_DISPLAY,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   const literalMask: SveadminComponentMask = [
     {

@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -10,20 +10,20 @@
     normalizeVisibleSizeExactKey,
     mergeProperties,
     wrapOnMouseAction,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import type {
     LiteralDisplayProps,
     ComponentLiteral,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import {
     prepareCopyValue,
-  } from '$lib/text-display/action/index.js'
+  } from '#lib/text-display/action/index.js'
 
   import type {
     TextareaDisplayProps,

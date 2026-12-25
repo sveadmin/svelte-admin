@@ -2,15 +2,15 @@
   import {
     DropdownSearch,
     getDisplayValueLabelOnly,
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import {
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     createOptionStore,
-  } from '$lib/option/index.js'
+  } from '#lib/option/index.js'
 
   import FlagInput from './flag-input.svelte'
 

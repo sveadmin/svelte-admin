@@ -6,16 +6,16 @@ import {
   COMPONENT,
   TEXT_INPUT_TYPE_NUMBER,
   TEXT_INPUT_TYPE_TEL,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   SveadminComponent,
   SveadminElementConfig,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   mergeProperties,
-} from '$lib/helper/index.js'
+} from '#lib/helper/index.js'
 
 import {
   allowCopyPaste,
@@ -23,7 +23,7 @@ import {
 
 import {
   preparePushExtraCharactersToNext,
-} from '$lib/input/index.js'
+} from '#lib/input/index.js'
 
 export function prepareExpandChildrenConfig(
   childrenConfig?: SveadminElementConfig | undefined,

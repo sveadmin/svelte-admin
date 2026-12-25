@@ -8,30 +8,30 @@ import type {
   CommonInputProps,
   SveadminComponent,
   ValueOptional,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ButtonInputProps,
-} from '$lib/button/index.js'
+} from '#lib/button/index.js'
 
 import type {
   ComponentLiteral,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import type {
   TextInputPartDate,
   TextInputPartDateTime,
   TextInputPartDateTimeObjects,
   TextInputPartTime,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import type {
   ComponentNumberInput,
-} from '$lib/number-input/index.js'
+} from '#lib/number-input/index.js'
 
 import type {
   TextDisplayProps,
-} from '$lib/text-display/index.js'
+} from '#lib/text-display/index.js'
 
 export const COMPONENT_TEXT_INPUT = 'text-input'
 

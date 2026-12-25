@@ -10,13 +10,13 @@
 
   import type {
     SveadminElementConfig,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     normalizeArray,
     mergeProperties,
     shake,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   // import './text-input.css'
 
@@ -27,7 +27,7 @@
 
   import {
     TextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import type {
     InputErrorProps,

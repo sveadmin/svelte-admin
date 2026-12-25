@@ -2,14 +2,14 @@
   import {
     BUTTON_LEVEL_OUTLINE,
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
     dataParser,
     normalizeArray,
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
   
   import type {
     TextDisplayProps,

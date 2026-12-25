@@ -1,15 +1,15 @@
 import {
   KEY_DOWN_ALLOWED_KEYS,
   KEY_DOWN_UNMATCHED,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   KeyMap,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   preventRepeat,
-} from '$lib/input/index.js'
+} from '#lib/input/index.js'
 
 import {
   continueOnKeyEvent,
@@ -18,7 +18,7 @@ import {
   preventDefault,
   prepareJumpToNext,
   prepareJumpToPrevious,
-} from '$lib/input/index.js'
+} from '#lib/input/index.js'
 
 export const numberKeyMap : KeyMap = {
   '^ArrowDown': continueOnKeyEvent,

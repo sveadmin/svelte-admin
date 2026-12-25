@@ -1,19 +1,19 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import type {
     AccordionControlProps,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   import {
     Checkbox,
-  } from '$lib/checkbox/index.js'
+  } from '#lib/checkbox/index.js'
 
   import {
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
     import { stopPropagation } from 'svelte/legacy';
 
 /**

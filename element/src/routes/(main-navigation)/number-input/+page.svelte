@@ -1,12 +1,12 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
-  import Number from '$lib/number-input/examples/number.ts.svelte'
-  import NumberWithCluster from '$lib/number-input/examples/number-with-cluster.ts.svelte'
-  import NumberValidators from '$lib/number-input/examples/number-validators.ts.svelte'
-  import NumberRange from '$lib/number-input/examples/number-range.ts.svelte'
+  import Number from '#lib/number-input/examples/number.ts.svelte'
+  import NumberWithCluster from '#lib/number-input/examples/number-with-cluster.ts.svelte'
+  import NumberValidators from '#lib/number-input/examples/number-validators.ts.svelte'
+  import NumberRange from '#lib/number-input/examples/number-range.ts.svelte'
 </script>
 <Accordion>
   {#snippet title()}

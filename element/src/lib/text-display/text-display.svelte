@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -9,11 +9,11 @@
     normalizeArray,
     mergeProperties,
     wrapOnMouseAction,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
   
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   import type {
     TextDisplayProps,

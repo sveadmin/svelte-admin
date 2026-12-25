@@ -6,30 +6,30 @@
   import {
     BUTTON_LEVEL_OUTLINE,
     SIZE_MEDIUM,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     focusPrevious,
     mergeStyles,
     normalizeArray,
     mergeProperties,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import type {
     ComponentButton,
-  } from '$lib/button/index.js';
+  } from '#lib/button/index.js';
 
   import {
     ImageWrapped,
-  } from '$lib/image/index.js';
+  } from '#lib/image/index.js';
 
   import {
     TextDisplay,
-  } from '$lib/text-display/index.js';
+  } from '#lib/text-display/index.js';
 
   import {
     type TextInputPartText,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import type {
     PasswordHelper,
@@ -38,7 +38,7 @@
 
   import {
     Cluster,
-  } from '$lib/cluster/index.js';
+  } from '#lib/cluster/index.js';
 
   import './password.css'
 

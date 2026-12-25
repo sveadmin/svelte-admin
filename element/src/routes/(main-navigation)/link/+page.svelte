@@ -3,19 +3,19 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Image,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import {
     Link,
-  } from '$lib/link/index.js'
+  } from '#lib/link/index.js'
 
   import {
     Tag,
-  } from '$lib/tag/index.js'
+  } from '#lib/tag/index.js'
 
   import logoVector from './assets/logo.svg'
   import logoGoogle from './assets/google.svg'

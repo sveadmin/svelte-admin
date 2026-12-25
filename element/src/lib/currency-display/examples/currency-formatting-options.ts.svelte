@@ -2,18 +2,18 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_CURRENCY_DISPLAY_CODE,
     NUMBER_CURRENCY_DISPLAY_NAME,
     NUMBER_CURRENCY_DISPLAY_NARROW_SYMBOL,
     NUMBER_CURRENCY_SIGN_ACCOUNTING,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     CurrencyDisplay,
-  } from '$lib/currency-display/index.js'
+  } from '#lib/currency-display/index.js'
 
 </script>
 

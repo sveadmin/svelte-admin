@@ -1,6 +1,6 @@
 import type {
   ValueHelperStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareCopy(valueHelper: ValueHelperStore) : (event?: Event) => boolean {
   return (event?: Event) : boolean => {

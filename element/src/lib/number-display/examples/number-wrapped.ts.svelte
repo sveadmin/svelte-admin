@@ -3,16 +3,16 @@
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NumberDisplayWrapped,
-  } from '$lib/number-display/index.js'
+  } from '#lib/number-display/index.js'
 
 </script>
 

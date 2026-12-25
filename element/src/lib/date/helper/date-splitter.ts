@@ -5,7 +5,7 @@ import {
 
 import type {
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   COMPONENT_INTERVAL,

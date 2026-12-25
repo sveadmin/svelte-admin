@@ -1,16 +1,24 @@
 import { svelteTesting } from "@testing-library/svelte/vite";
 import { sveltekit } from '@sveltejs/kit/vite';
+import adapter from '@sveltejs/adapter-node';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-    plugins: [sveltekit()],
+    plugins: [
+        sveltekit({
+            adapter: adapter(),
+            // former top-level svelte.config.js options, forwarded to vite-plugin-svelte:
+            preprocess: vitePreprocess()
+        })
+    ],
     server: {
         allowedHosts: ['fnt.local'],
         host: '0.0.0.0',
         port: 8741,
     },
     test: {
-        workspace: [{
+        projects: [{
             extends: "./vite.config.ts",
             plugins: [svelteTesting()],
 

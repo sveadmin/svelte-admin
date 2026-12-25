@@ -4,15 +4,15 @@ import type {
   ContainerStyleOptional,
   OnClickOptional,
   StyleOptional,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   NumberDisplayProps,
-} from '$lib/number-display/types.js'
+} from '#lib/number-display/types.js'
 
 import type {
   NumberUnitDisplay,
-} from '$lib/number/types.js'
+} from '#lib/number/types.js'
 
 export const COMPONENT_NUMBER_DISPLAY = 'number-display'
 

@@ -1,11 +1,11 @@
 <script lang="ts">
   import {
     CheckboxSwitch,
-  } from '$lib/checkbox-switch/index.js'
+  } from '#lib/checkbox-switch/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 </script>
 
 {#snippet customLabel(value: boolean)}

@@ -4,11 +4,11 @@ import type {
   SveadminComponent,
   SveadminComponentMask,
   ValueOptional,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   DateTimeDefinitions,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 export const COMPONENT_LITERAL = 'literal'
 

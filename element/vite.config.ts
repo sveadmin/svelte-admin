@@ -1,10 +1,19 @@
 import { svelteTesting } from "@testing-library/svelte/vite";
 import { sveltekit } from '@sveltejs/kit/vite';
+import adapter from '@sveltejs/adapter-node';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig } from 'vite';
 import basicSsl from "@vitejs/plugin-basic-ssl"
 
 export default defineConfig({
-    plugins: [sveltekit(), basicSsl()],
+    plugins: [
+        sveltekit({
+            adapter: adapter(),
+            // former top-level svelte.config.js options, forwarded to vite-plugin-svelte:
+            preprocess: vitePreprocess()
+        }),
+        basicSsl()
+    ],
 	resolve: process.env.VITEST
 		? {
             conditions: ['browser']
@@ -17,7 +26,7 @@ export default defineConfig({
         port: 8742,
     },
     test: {
-        workspace: [{
+        projects: [{
             extends: "./vite.config.ts",
             plugins: [svelteTesting()],
 

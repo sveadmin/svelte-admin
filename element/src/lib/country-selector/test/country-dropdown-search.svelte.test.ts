@@ -5,7 +5,7 @@ import { userEvent } from '@testing-library/user-event'
 
 import {
   prepareMaskPartReducer,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import {
   CountrySelector,

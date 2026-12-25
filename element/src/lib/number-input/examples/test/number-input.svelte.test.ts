@@ -5,11 +5,11 @@ import { userEvent } from '@testing-library/user-event'
 
 import {
   prepareMaskPartReducer,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import {
   NumberInput,
-} from '$lib/number-input/index.js'
+} from '#lib/number-input/index.js'
 
 import NumberWithCluster from '../number-with-cluster.ts.svelte'
 import NumberValidators from '../number-validators.ts.svelte'

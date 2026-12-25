@@ -1,23 +1,23 @@
 <script lang="ts">
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     ImageWrapped,
-  } from '$lib/image/index.js'
+  } from '#lib/image/index.js'
 
   import {
     SIZE_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import type {
     Icon,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import logoVector from './assets/logo.svg'
   import logoRasterized from './assets/logo.png'

@@ -17,11 +17,11 @@
     wrapOnEvent,
     wrapOnInit,
     wrapOnKeyPress,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     TEXT_INPUT_TYPE_TEXT,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     ariaParser,
@@ -30,7 +30,7 @@
     normalizeArray,
     normalizeVisibleSize,
     shake,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import './text-input.css'
 
@@ -42,7 +42,7 @@
     prepareInputOnKeyDown,
     prepareInputOnKeyUp,
     prepareOnFocus,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import type {
     TextInputProps,

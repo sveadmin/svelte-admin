@@ -1,16 +1,16 @@
 <script lang="ts">
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     TEXT_INPUT_TYPE_NUMBER,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     TextInput,
     TextWrappedInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   let boundValue = $state('')
   let boundPlaceholder = $state('Change me!')

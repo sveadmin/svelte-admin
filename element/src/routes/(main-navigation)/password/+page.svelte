@@ -1,10 +1,10 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
-  import PasswordSimple from '$lib/password-input/examples/password.ts.svelte'
-  import PasswordWrapped from '$lib/password-input/examples/password-wrapped.ts.svelte'
+  import PasswordSimple from '#lib/password-input/examples/password.ts.svelte'
+  import PasswordWrapped from '#lib/password-input/examples/password-wrapped.ts.svelte'
 </script>
 
 <Accordion>

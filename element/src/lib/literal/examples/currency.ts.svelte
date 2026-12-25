@@ -2,16 +2,16 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_STYLE_CURRENCY,
     TEXT_DISPLAY_TYPE_NUMBER,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   const currencyFormat1 = [
     'Format number as currency: ',

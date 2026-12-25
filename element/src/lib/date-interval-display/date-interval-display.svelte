@@ -1,7 +1,7 @@
 <script lang="ts">
   import {
     DateDisplay,
-  } from '$lib/date-display/index.js'
+  } from '#lib/date-display/index.js'
   
   import {
     DISPLAY_INTERVAL_DATE,

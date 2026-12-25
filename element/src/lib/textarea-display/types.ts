@@ -16,12 +16,12 @@ import type {
   SveadminComponent,
   VisibleHeightOptional,
   VisibleWidthOptional,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   LiteralDisplayProps,
   ComponentLiteral,
-} from '$lib/literal/types.js'
+} from '#lib/literal/types.js'
 
 export const COMPONENT_TEXTAREA_DISPLAY = 'textarea'
 

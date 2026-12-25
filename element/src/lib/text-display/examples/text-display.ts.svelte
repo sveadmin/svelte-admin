@@ -1,17 +1,17 @@
 <script lang="ts">
   import {
     TextDisplay,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
 </script>
 

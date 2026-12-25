@@ -1,21 +1,21 @@
 <script lang="ts">
   import {
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
   
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     getDisplayValueValueOnly,
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import {
     phonePrefixOptions as defaultPhonePrefixOptions,
     PhonePrefixSelector
-   } from '$lib/phone-prefix-selector/index.js'
+   } from '#lib/phone-prefix-selector/index.js'
 
   const phonePrefixOptions = defaultPhonePrefixOptions.filter(value => ['+1', '+44', '+49', '+34'].indexOf(value.value) > -1)
 

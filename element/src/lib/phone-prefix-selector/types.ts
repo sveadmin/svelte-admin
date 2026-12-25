@@ -2,11 +2,11 @@ import type {
   CommonInputProps,
   Option,
   OptionStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   CountrySelectorProps,
-} from '$lib/country-selector/index.js'
+} from '#lib/country-selector/index.js'
 
 export const COMPONENT_PHONE_PREFIX_SELECTOR = 'phone-prefix-selector'
 

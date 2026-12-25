@@ -2,24 +2,24 @@
   import {
     dateSplitter,
     COMPONENT_DATE_TIME,
-  } from '$lib/date/index.js'
+  } from '#lib/date/index.js'
 
   import type {
     ComponentDateTime,
     DateTimeDisplayProps,
-  } from '$lib/date/index.js'
+  } from '#lib/date/index.js'
 
   import {
     mergeProperties
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     TextDisplay,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import type {
     TextDisplayProps,
-  } from '$lib/text-display/index.js'
+  } from '#lib/text-display/index.js'
 
   import {
     convertDate,

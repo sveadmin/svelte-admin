@@ -1,6 +1,6 @@
 import type {
   ValueHelperStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function prepareSuggestionOnClick (
   valueHelper: ValueHelperStore, 

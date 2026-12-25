@@ -1,5 +1,4 @@
-import { browser } from '$app/environment'
-import { page } from '$app/stores';  
+import { page } from '$app/state'
 
 import {
   type StatusData,
@@ -8,16 +7,6 @@ import {
 } from '../types.js'
 
 export function prepareAdd(store: StatusData) {
-  let currentRoute: string
-
-  if (browser) {
-    page.subscribe(currentValue => {
-      currentRoute = currentValue?.url?.pathname
-    })
-  } else {
-    currentRoute = 'SERVER'
-  }
-
   return (parameters: StatusMessage | string) => {
     if (typeof parameters === 'string') {
       parameters = {
@@ -26,7 +15,7 @@ export function prepareAdd(store: StatusData) {
     }
     store.messages.unshift({
       message: parameters.message,
-      route: parameters.route ?? currentRoute,
+      route: parameters.route ?? page?.url?.pathname ?? 'SERVER',
       type: parameters.type ?? STATUS_TYPE_NORMAL,
       dismissed: false,
       id: store.messages.length,

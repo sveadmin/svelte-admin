@@ -1,16 +1,16 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import SimpleTextareaInput from '$lib/textarea-input/examples/textarea-input.ts.svelte'
-  import SimpleTextareaInputBound from '$lib/textarea-input/examples/textarea-input-bound.ts.svelte'
-  import SimpleTextareaInputSanitize from '$lib/textarea-input/examples/textarea-input-sanitize.ts.svelte'
-  import TextareaInputFixedSize from '$lib/textarea-input/examples/textarea-input-fixed-size.ts.svelte'
-  import TextareaInputResize from '$lib/textarea-input/examples/textarea-input-resize.ts.svelte'
-  import TextareaInputSpellcheck from '$lib/textarea-input/examples/textarea-input-spellcheck.ts.svelte'
-  import TextareaWrappedInput from '$lib/textarea-input/examples/textarea-input-wrapped.ts.svelte'
+  import SimpleTextareaInput from '#lib/textarea-input/examples/textarea-input.ts.svelte'
+  import SimpleTextareaInputBound from '#lib/textarea-input/examples/textarea-input-bound.ts.svelte'
+  import SimpleTextareaInputSanitize from '#lib/textarea-input/examples/textarea-input-sanitize.ts.svelte'
+  import TextareaInputFixedSize from '#lib/textarea-input/examples/textarea-input-fixed-size.ts.svelte'
+  import TextareaInputResize from '#lib/textarea-input/examples/textarea-input-resize.ts.svelte'
+  import TextareaInputSpellcheck from '#lib/textarea-input/examples/textarea-input-spellcheck.ts.svelte'
+  import TextareaWrappedInput from '#lib/textarea-input/examples/textarea-input-wrapped.ts.svelte'
 </script>
 
 <Accordion>

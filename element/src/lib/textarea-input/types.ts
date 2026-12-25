@@ -5,16 +5,16 @@ import type {
   IsAttachedOnRightOptional,
   SveadminComponent,
   VisibleSize,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ComponentLiteral,
   LiteralDisplayProps,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import type {
   TextareaDisplayProps,
-} from '$lib/textarea-display/types.js'
+} from '#lib/textarea-display/types.js'
 
 export const COMPONENT_TEXTAREA_INPUT = 'textarea-input'
 

@@ -1,6 +1,6 @@
 import {
   defaultComponents,
-} from '$lib/component/index.js'
+} from '#lib/component/index.js'
 
 import Image from './image.svelte'
 import ImageMap from './image-map.svelte'

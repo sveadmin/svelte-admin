@@ -12,7 +12,7 @@
 
   import {
     Button,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     ariaParser,
@@ -23,32 +23,32 @@
     normalizeArray,
     normalizeVisibleSize,
     wrapOnFocus,
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import {
     createOptionStore,
-  } from '$lib/option/index.js'
+  } from '#lib/option/index.js'
 
   import {
     TextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import {
     createValueHelperStore,
-  } from '$lib/value-helper/index.js'
+  } from '#lib/value-helper/index.js'
 
   import {
     TEXT_INPUT_TYPE_TEXT,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import type {
     KeyMap,
     OptionIndexed,
     ValueHelperStore,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
-  } from '$lib/helper/index.js'
+  } from '#lib/helper/index.js'
 
   import type {
     DropdownSearchInputProps,

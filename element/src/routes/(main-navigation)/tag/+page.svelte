@@ -3,20 +3,20 @@
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import type {
     ButtonInputProps,
-  } from '$lib/button/index.js'
+  } from '#lib/button/index.js'
 
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Tag,
-  } from '$lib/tag/index.js'
+  } from '#lib/tag/index.js'
 
   const buttonConfig : ButtonInputProps = {
     icon: 'share-android-solid'

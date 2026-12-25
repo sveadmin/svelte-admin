@@ -1,11 +1,11 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
-  import ClusterWrapped from '$lib/cluster/examples/cluster-wrapped.ts.svelte'
-  import CreditCard from '$lib/cluster/examples/credit-card.ts.svelte'
-  import IpAddress from '$lib/cluster/examples/ip-address.ts.svelte'
+  import ClusterWrapped from '#lib/cluster/examples/cluster-wrapped.ts.svelte'
+  import CreditCard from '#lib/cluster/examples/credit-card.ts.svelte'
+  import IpAddress from '#lib/cluster/examples/ip-address.ts.svelte'
 </script>
 
 <Accordion>

@@ -5,24 +5,24 @@ import type {
   Option,
   OptionStore,
   SveadminComponent,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   ClusterDisplayProps,
-} from '$lib/cluster/index.js'
+} from '#lib/cluster/index.js'
 
 import type {
   DropdownSearchExportProps,
   DropdownSearchInputProps,
-} from '$lib/dropdown-search/index.js'
+} from '#lib/dropdown-search/index.js'
 
 import type {
   ImageDisplayProps
-} from '$lib/image/index.js';
+} from '#lib/image/index.js';
 
 import type {
   TextInputProps,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 export const COMPONENT_COUNTRY_SELECTOR = 'country-selector'
 

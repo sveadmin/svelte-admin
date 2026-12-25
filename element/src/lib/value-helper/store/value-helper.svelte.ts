@@ -1,6 +1,6 @@
 import type{
   ValueHelperStore,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function createValueHelperStore(value?: string | number | null, key?: string): ValueHelperStore {
   if (!value) {

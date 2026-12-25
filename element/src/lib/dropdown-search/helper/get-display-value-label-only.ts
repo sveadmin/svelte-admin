@@ -1,6 +1,6 @@
 import type {
   OptionIndexed,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 export function getDisplayValueLabelOnly (key?: string | null, option?: OptionIndexed) : string | null {
   if (key) {

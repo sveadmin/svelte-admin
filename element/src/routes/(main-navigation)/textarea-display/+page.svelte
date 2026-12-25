@@ -1,10 +1,10 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import SimpleTextareaDisplay from '$lib/textarea-display/examples/textarea-display.ts.svelte'
+  import SimpleTextareaDisplay from '#lib/textarea-display/examples/textarea-display.ts.svelte'
 </script>
 
 <Accordion>

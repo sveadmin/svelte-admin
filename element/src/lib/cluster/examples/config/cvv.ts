@@ -5,12 +5,12 @@ import {
 
 import {
   COMPONENT_TEXT_INPUT,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 import type {
   ComponentTextInput,
   TextInputProps,
-} from '$lib/text-input/index.js'
+} from '#lib/text-input/index.js'
 
 export const cvvGenerator = (options : TextInputProps = {}) : ComponentTextInput => {
   return {

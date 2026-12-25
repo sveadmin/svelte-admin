@@ -1,14 +1,14 @@
 <script lang="ts">
   import {
     Accordion,
-  } from '$lib/accordion/index.js'
+  } from '#lib/accordion/index.js'
 
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import SimpleTextDisplay from '$lib/text-display/examples/text-display.ts.svelte'
+  import SimpleTextDisplay from '#lib/text-display/examples/text-display.ts.svelte'
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import SimpleTextDisplayWrapped from '$lib/text-display/examples/text-display-wrapped.ts.svelte'
+  import SimpleTextDisplayWrapped from '#lib/text-display/examples/text-display-wrapped.ts.svelte'
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import TextDisplayCopy from '$lib/text-display/examples/text-display-copy.svelte'
+  import TextDisplayCopy from '#lib/text-display/examples/text-display-copy.svelte'
 </script>
 
 <Accordion>

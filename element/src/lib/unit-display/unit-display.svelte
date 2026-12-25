@@ -1,19 +1,19 @@
 <script lang="ts">
   // @ts-ignore: This is a functioning and correct import, sometimes TS does not understand svelte files
-  import TextDisplay from '$lib/text-display/text-display.svelte'
+  import TextDisplay from '#lib/text-display/text-display.svelte'
 
   import {
     NUMBER_STYLE_CURRENCY,
     NUMBER_STYLE_UNIT,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     spreadOptions,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import type {
     NumberOptions,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     optionConverterFractionDigits,
@@ -22,7 +22,7 @@
     optionConverterSignDisplay,
     optionConverterUseGrouping,
     optionConverterZeroPadded,
-  } from '$lib/number-display/helper/index.js'
+  } from '#lib/number-display/helper/index.js'
 
   import {
     optionConverterUnit,

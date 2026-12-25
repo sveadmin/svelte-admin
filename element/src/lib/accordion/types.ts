@@ -13,7 +13,7 @@ import type {
 
 import type {
   ImageWrappedDisplayProps,
-} from '$lib/image/index.js'
+} from '#lib/image/index.js'
 
 export interface AccordionContentProps extends
   ClassListOptional,

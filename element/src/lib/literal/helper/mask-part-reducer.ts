@@ -1,15 +1,15 @@
 import {
   COMPONENT,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import type {
   SveadminComponent,
   SveadminComponentMask,
-} from '$lib/types.js'
+} from '#lib/types.js'
 
 import {
   COMPONENT_LITERAL,
-} from '$lib/literal/index.js'
+} from '#lib/literal/index.js'
 
 import {
   prepareParseDateFormat,
@@ -28,21 +28,21 @@ import {
   COMPONENT_WEEKDAY, 
   COMPONENT_YEAR,
   DEFAULT_LOCALE,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import type {
   ComponentDate,
   ComponentDateTime,
   ComponentTime,
-} from '$lib/date/index.js'
+} from '#lib/date/index.js'
 
 import {
   TEXT_DISPLAY_TYPE_NUMBER,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import {
   COMPONENT_TEXT_DISPLAY,
-} from '$lib/text-display/types.js'
+} from '#lib/text-display/types.js'
 
 import {
   parseLiteralShortCuts,

@@ -1,17 +1,17 @@
 <script lang="ts">
   import {
     getDisplayValueDefault,
-  } from '$lib/dropdown-search/index.js'
+  } from '#lib/dropdown-search/index.js'
 
   import {
     createOptionStore,
-  } from '$lib/option/index.js'
+  } from '#lib/option/index.js'
 
   import {
     countryOptions,
     CountrySelector,
     sortByLabel,
-  } from '$lib/country-selector/index.js'
+  } from '#lib/country-selector/index.js'
 
   import {
     phonePrefixOptions as defaultPhonePrefixOptions,

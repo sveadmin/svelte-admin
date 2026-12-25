@@ -2,7 +2,7 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 </script>
 <GridContainer class="demopage-grid">
   <GridLine style="align-items: flex-start">

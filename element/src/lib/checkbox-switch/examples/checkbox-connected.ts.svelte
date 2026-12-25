@@ -3,19 +3,19 @@
     SIZE_EXTRA_LARGE,
     SIZE_LARGE,
     SIZE_SMALL,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 
   import {
     TextInput,
-  } from '$lib/text-input/index.js'
+  } from '#lib/text-input/index.js'
 
   import {
     CheckboxSwitch,
-  } from '$lib/checkbox-switch/index.js'
+  } from '#lib/checkbox-switch/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 </script>
 
 <GridLine>

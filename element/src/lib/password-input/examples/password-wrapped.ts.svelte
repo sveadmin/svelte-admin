@@ -1,21 +1,21 @@
 <script lang="ts">
   import {
     PasswordWrappedInput,
-  } from '$lib/password-input/index.js'
+  } from '#lib/password-input/index.js'
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Input,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     SIZE_SMALL,
     SIZE_LARGE,
     SIZE_EXTRA_LARGE,
-  } from '$lib/types.js'
+  } from '#lib/types.js'
 </script>
 
 <GridLine>

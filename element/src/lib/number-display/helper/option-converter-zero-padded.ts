@@ -1,6 +1,6 @@
 import type {
   NumberOptions,
-} from '$lib/number/index.js'
+} from '#lib/number/index.js'
 
 import type {
   NumberDisplayProps,

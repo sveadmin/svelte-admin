@@ -18,16 +18,16 @@
 
   import {
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     Input,
     InputWrapped,
-  } from '$lib/input/index.js'
+  } from '#lib/input/index.js'
 
   import {
     DateDisplay,
-  } from '$lib/date-display/index.js'
+  } from '#lib/date-display/index.js'
 
   let boundDateValue: string = $state(''),
     lowerBoundary: number = $state(0),

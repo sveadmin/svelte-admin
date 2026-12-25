@@ -2,17 +2,17 @@
   import {
     GridContainer,
     GridLine,
-  } from '$lib/grid/index.js'
+  } from '#lib/grid/index.js'
 
   import {
     NUMBER_STYLE_DECIMAL,
     NUMBER_STYLE_PERCENT,
     TEXT_DISPLAY_TYPE_NUMBER,
-  } from '$lib/number/index.js'
+  } from '#lib/number/index.js'
 
   import {
     Literal,
-  } from '$lib/literal/index.js'
+  } from '#lib/literal/index.js'
 
   const numberFormat1 = [
     {
