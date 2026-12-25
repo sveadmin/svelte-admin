@@ -87,7 +87,8 @@
     "build": "vite build",
     "dev": "vite dev",
     "package": "svelte-kit sync && svelte-package && publint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "lint": "eslint ."
   },
   "peerDependencies": {
     "svelte": "^5.59.2"
