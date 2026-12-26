@@ -8,6 +8,7 @@
   import NumberValidators from '#lib/number-input/examples/number-validators.ts.svelte'
   import NumberRange from '#lib/number-input/examples/number-range.ts.svelte'
 </script>
+{#if false}
 <Accordion>
   {#snippet title()}
     <h2>Normal number input</h2>
@@ -21,6 +22,7 @@
   {/snippet}
   <NumberWithCluster />
 </Accordion>
+{/if}
 
 <Accordion>
   {#snippet title()}
@@ -29,9 +31,11 @@
   <NumberValidators />
 </Accordion>
 
+{#if false}
 <Accordion>
   {#snippet title()}
     <h2>Number range with connected inputs</h2>
   {/snippet}
   <NumberRange />
 </Accordion>
+{/if}

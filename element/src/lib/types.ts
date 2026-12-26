@@ -242,6 +242,15 @@ export const UTILITY_INPUT_TYPES = [
 
 export type UtilityInputTypes = typeof UTILITY_INPUT_TYPES[number]
 
+export interface ValueHandler<T = any> {
+  current?: string | string[] | null; // What the user last typed in
+  display?: string | string[] | null; // The value bound to the input element
+  key?: string;
+  option?: OptionIndexed;
+  original?: T | null; // Key from the last update
+  value: T | null; // Last selected value
+}
+
 export interface ValueHelperStore {
   current?: string | number | string[] | number[] | null; // What the user last typed in
   inputFocused?: boolean;

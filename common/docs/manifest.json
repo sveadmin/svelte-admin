@@ -1,0 +1,106 @@
+{
+  "okf_version": "0.3",
+  "bundle": "common/docs",
+  "package": "@sveadmin/common",
+  "package_version": "0.6.0",
+  "license": "BSD-3-Clause",
+  "svelte": "^5.59.2",
+  "generated": "2026-12-25",
+  "status": "intent-filled — module purposes, whys and usage examples maintainer-confirmed 2026-12-25; rune and screen experimental; validator refactoring note pending; style decisions recorded in code-style.md",
+  "documents": [
+    { "path": "index.md", "type": "index", "title": "Bundle index" },
+    { "path": "overview.md", "type": "concept", "title": "Overview" },
+    { "path": "code-style.md", "type": "concept", "title": "Code style guide" },
+    {
+      "path": "modules/api-fetch.md",
+      "type": "reference",
+      "module": "api-fetch",
+      "subpath_export": true,
+      "exports": ["prepareApiFetch", "parseUtcDate", "METHOD_DELETE", "METHOD_GET", "METHOD_PATCH", "METHOD_POST", "METHOD_PUT", "CACHE_NO_CACHE", "ALLOWED_METHODS", "Method"]
+    },
+    {
+      "path": "modules/external-data.md",
+      "type": "reference",
+      "module": "external-data",
+      "subpath_export": true,
+      "exports": ["externalData"]
+    },
+    {
+      "path": "modules/i18n.md",
+      "type": "reference",
+      "module": "i18n",
+      "subpath_export": true,
+      "exports": ["i18n", "createTranslationStore", "LOCALE_*"],
+      "note": "factory alias createTranslationStore pending alignment to instantiate (style decision 4)"
+    },
+    {
+      "path": "modules/json-api.md",
+      "type": "reference",
+      "module": "json-api",
+      "subpath_export": true,
+      "exports": ["prepareJsonApi", "constructRelativeUrl", "convertToJsonApi", "encodeUriParam", "jsonEncodeBody", "emptyBody", "parseJson"]
+    },
+    {
+      "path": "modules/loader.md",
+      "type": "reference",
+      "module": "loader",
+      "subpath_export": true,
+      "exports": ["loader", "createLoader"],
+      "note": "factory alias createLoader pending alignment to instantiate (style decision 4)"
+    },
+    {
+      "path": "modules/noop.md",
+      "type": "reference",
+      "module": "noop",
+      "subpath_export": true,
+      "exports": ["noop", "noopTrue"]
+    },
+    {
+      "path": "modules/router.md",
+      "type": "reference",
+      "module": "router",
+      "subpath_export": true,
+      "exports": ["router"]
+    },
+    {
+      "path": "modules/rune.md",
+      "type": "reference",
+      "module": "rune",
+      "subpath_export": false,
+      "experimental": true,
+      "exports": ["rune", "readOnlyRune", "Rune"]
+    },
+    {
+      "path": "modules/screen.md",
+      "type": "reference",
+      "module": "screen",
+      "subpath_export": false,
+      "experimental": true,
+      "exports": ["screen", "setupScreens"],
+      "note": "factory alias setupScreens pending alignment to instantiate (style decision 4)"
+    },
+    {
+      "path": "modules/status.md",
+      "type": "reference",
+      "module": "status",
+      "subpath_export": true,
+      "exports": ["status", "STATUS_TYPE_NORMAL", "STATUS_TYPE_ERROR", "STATUS_ALLOWED_TYPES"],
+      "note": "SvelteKit dependency: action/add.ts imports $app/state"
+    },
+    {
+      "path": "modules/validator.md",
+      "type": "reference",
+      "module": "validator",
+      "subpath_export": true,
+      "exports": ["createFieldValidator", "createValidatorMiddleware", "passthroughValidator", "allowedListValidator", "blockedListValidator", "emailValidator", "equalLengthValidator", "greaterThanValidator", "greaterThanOrEqualValidator", "hasLowercaseValidator", "hasMemberValidator", "hasUppercaseValidator", "lessThanValidator", "lessThanOrEqualValidator", "longerThanValidator", "longerThanOrEqualValidator", "nestedValidator", "notEqualToFieldValidator", "onlyLowercaseValidator", "onlyUppercaseValidator", "regexValidator", "requiredValidator", "shorterThanValidator", "shorterThanOrEqualValidator", "validDateValidator"],
+      "note": "needs refactoring: separate validator definitions from results (maintainer 2026-12-25)"
+    },
+    {
+      "path": "modules/window-scroll.md",
+      "type": "reference",
+      "module": "window-scroll",
+      "subpath_export": false,
+      "exports": ["getWindowScroll", "ScrollData"]
+    }
+  ]
+}

@@ -199,11 +199,13 @@
       .map(validatorParser)
       .map(attachComponents)
 
-    Object.keys(nestedValidators).map((key: number) => {
-      if (!nestedValidatorsMap[key]) {
-        validators.appendValidator(nestedValidator(nestedValidators[key]))
-        nestedValidatorsMap[key] = true
-      }
+    untrack(() => {
+      Object.keys(nestedValidators).map((key: number) => {
+        if (!nestedValidatorsMap[key]) {
+          validators.appendValidator(nestedValidator(nestedValidators[key]))
+          nestedValidatorsMap[key] = true
+        }
+      })
     })
 
     if (isClearButtonEnabled

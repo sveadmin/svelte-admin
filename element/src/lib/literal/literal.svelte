@@ -72,7 +72,7 @@
   })
   loadParseValue()
 
-  $inspect('LITERAL DV', displayValue)
+//  $inspect('LITERAL DV', displayValue)
 </script>
 
 {#if isHTML}
